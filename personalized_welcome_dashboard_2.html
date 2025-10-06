@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IKIMINA eBanking</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              "display": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-200">
+<div class="flex h-screen">
+<aside class="flex-col w-64 bg-white dark:bg-gray-900/50 p-6 hidden lg:flex">
+<div class="flex items-center gap-3 mb-10">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-12" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAsrBu8lCfkHgjNlPI0ZUyHOFPC1Q-JEr_ZyI65lrwUcdOixj6htPWCPAhZCn4JG2vle0NNbcIrGjRFDnRNsIbBlp-RT7dffV8hvjUZ17KBEfd44o3ObdsyDK4QDGDleIZBScuC9PWFODDOU49EMsBNtPfte3PGnRkJtyZ777Gq1hMPhIKQ9ZHvDjh2HDhNeppO5ipQcOurrux4_P3H4wbNPf0PeY2xaRIngG4vMGqZRfoYnjFoVij4PbtthR33L9uUJfb8h6Wr3_M");'></div>
+<div>
+<h1 class="text-base font-bold text-gray-900 dark:text-white">Emily Carter</h1>
+<p class="text-sm text-gray-500 dark:text-gray-400">IKIMINA Member</p>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg bg-primary/10 dark:bg-primary/20 text-primary font-bold" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,115.55V208a16,16,0,0,1-16,16H168a16,16,0,0,1-16-16V168a8,8,0,0,0-8-8H112a8,8,0,0,0-8,8v40a16,16,0,0,1-16,16H48a16,16,0,0,1-16-16V115.55a16,16,0,0,1,5.17-11.78l80-75.48.11-.11a16,16,0,0,1,21.53,0,1.14,1.14,0,0,0,.11.11l80,75.48A16,16,0,0,1,224,115.55Z"></path>
+</svg>
+<span class="text-sm">Home</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary transition-colors" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,48H32A16,16,0,0,0,16,64V192a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V64A16,16,0,0,0,224,48Zm0,16V88H32V64Zm0,128H32V104H224v88Zm-16-24a8,8,0,0,1-8,8H168a8,8,0,0,1,0-16h32A8,8,0,0,1,208,168Zm-64,0a8,8,0,0,1-8,8H120a8,8,0,0,1,0-16h16A8,8,0,0,1,144,168Z"></path>
+</svg>
+<span class="text-sm">Accounts</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary transition-colors" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M152,120H136V56h8a32,32,0,0,1,32,32,8,8,0,0,0,16,0,48.05,48.05,0,0,0-48-48h-8V24a8,8,0,0,0-16,0V40h-8a48,48,0,0,0,0,96h8v64H104a32,32,0,0,1-32-32,8,8,0,0,0-16,0,48.05,48.05,0,0,0,48,48h16v16a8,8,0,0,0,16,0V216h16a48,48,0,0,0,0-96Zm-40,0a32,32,0,0,1,0-64h8v64Zm40,80H136V136h16a32,32,0,0,1,0,64Z"></path>
+</svg>
+<span class="text-sm">Payments</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary transition-colors" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,48H32A16,16,0,0,0,16,64V192a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V64A16,16,0,0,0,224,48Zm0,16V88H32V64Zm0,128H32V104H224v88Zm-16-24a8,8,0,0,1-8,8H168a8,8,0,0,1,0-16h32A8,8,0,0,1,208,168Zm-64,0a8,8,0,0,1-8,8H120a8,8,0,0,1,0-16h16A8,8,0,0,1,144,168Z"></path>
+</svg>
+<span class="text-sm">Cards</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary transition-colors" href="#">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z"></path>
+</svg>
+<span class="text-sm">Profile</span>
+</a>
+</nav>
+</aside>
+<main class="flex-1 p-6 lg:p-8 overflow-y-auto">
+<header class="mb-8">
+<h1 class="text-3xl font-bold text-gray-900 dark:text-white">Welcome back, Emily</h1>
+<p class="text-gray-500 dark:text-gray-400">Here's your financial overview for today.</p>
+</header>
+<section class="mb-10">
+<h2 class="text-xl font-bold mb-4 text-gray-900 dark:text-white">Accounts</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="bg-white dark:bg-gray-900/50 rounded-xl p-4 shadow-sm hover:shadow-lg transition-shadow">
+<div class="w-full h-40 bg-center bg-cover rounded-lg mb-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBk5P2CoGusUEYv3MNWPpph_ARlxFlGNEnJNHPem0JgtNIQvwOZKI6mXMQOlyrT47tobDG3u-wsfoauAMadReF1DSZqBa8tGJLQWyOzX4rRQdXBnduWfAf23gwdaSd6BkY4BHpVLh9kZquk5envwkdm0a4gr_vvl2NzFG91PpBVPsqymHN7OSgwyt1Bx9a573mBcMknJmbn5eIV-8WdYzTM1M7GW69Ter15DGqt-JE_KnqzWWYrlC5h1rMgbUlP_xEXnAUJQ4jnLLU");'></div>
+<div>
+<p class="font-semibold text-gray-800 dark:text-gray-200">Checking Account</p>
+<p class="text-2xl font-bold text-gray-900 dark:text-white">RWF 5,320,500</p>
+</div>
+</div>
+<div class="bg-white dark:bg-gray-900/50 rounded-xl p-4 flex flex-col items-center justify-center border-2 border-dashed border-gray-300 dark:border-gray-700 hover:border-primary transition-colors">
+<div class="bg-primary/10 dark:bg-primary/20 text-primary rounded-full p-3 mb-2">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M224,128a8,8,0,0,1-8,8H136v88a8,8,0,0,1-16,0V136H32a8,8,0,0,1,0-16h88V32a8,8,0,0,1,16,0v88h88A8,8,0,0,1,224,128Z"></path></svg>
+</div>
+<p class="font-semibold text-primary">Add New Account</p>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 xl:grid-cols-3 gap-8">
+<section class="xl:col-span-2">
+<h2 class="text-xl font-bold mb-4 text-gray-900 dark:text-white">Recent Transactions</h2>
+<div class="space-y-2">
+<div class="flex items-center gap-4 bg-white dark:bg-gray-900/50 p-4 rounded-lg shadow-sm">
+<div class="flex items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 text-primary shrink-0 size-12">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M222.14,58.87A8,8,0,0,0,216,56H54.68L49.79,29.14A16,16,0,0,0,34.05,16H16a8,8,0,0,0,0,16h18L59.56,172.29a24,24,0,0,0,5.33,11.27,28,28,0,1,0,44.4,8.44h45.42A27.75,27.75,0,0,0,152,204a28,28,0,1,0,28-28H83.17a8,8,0,0,1-7.87-6.57L72.13,152h116a24,24,0,0,0,23.61-19.71l12.16-66.86A8,8,0,0,0,222.14,58.87ZM96,204a12,12,0,1,1-12-12A12,12,0,0,1,96,204Zm96,0a12,12,0,1,1-12-12A12,12,0,0,1,192,204Zm4-74.57A8,8,0,0,1,188.1,136H69.22L57.59,72H206.41Z"></path></svg>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-gray-800 dark:text-gray-200">Grocery Store</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">June 20, 2024</p>
+</div>
+<p class="font-bold text-red-500">-RWF 75,200</p>
+</div>
+<div class="flex items-center gap-4 bg-white dark:bg-gray-900/50 p-4 rounded-lg shadow-sm">
+<div class="flex items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 text-primary shrink-0 size-12">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M216,40H40A16,16,0,0,0,24,56V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A16,16,0,0,0,216,40Zm0,160H40V56H216V200ZM176,88a48,48,0,0,1-96,0,8,8,0,0,1,16,0,32,32,0,0,0,64,0,8,8,0,0,1,16,0Z"></path></svg>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-gray-800 dark:text-gray-200">Online Shopping</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">June 19, 2024</p>
+</div>
+<p class="font-bold text-red-500">-RWF 120,000</p>
+</div>
+<div class="flex items-center gap-4 bg-white dark:bg-gray-900/50 p-4 rounded-lg shadow-sm">
+<div class="flex items-center justify-center rounded-full bg-primary/10 dark:bg-primary/20 text-primary shrink-0 size-12">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M72,88V40a8,8,0,0,1,16,0V88a8,8,0,0,1-16,0ZM216,40V224a8,8,0,0,1-16,0V176H152a8,8,0,0,1-8-8,268.75,268.75,0,0,1,7.22-56.88c9.78-40.49,28.32-67.63,53.63-78.47A8,8,0,0,1,216,40ZM200,53.9c-32.17,24.57-38.47,84.42-39.7,106.1H200ZM119.89,38.69a8,8,0,1,0-15.78,2.63L112,88.63a32,32,0,0,1-64,0l7.88-47.31a8,8,0,1,0-15.78-2.63l-8,48A8.17,8.17,0,0,0,32,88a48.07,48.07,0,0,0,40,47.32V224a8,8,0,0,0,16,0V135.32A48.07,48.07,0,0,0,128,88a8.17,8.17,0,0,0-.11-1.31Z"></path></svg>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-gray-800 dark:text-gray-200">Restaurant</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">June 18, 2024</p>
+</div>
+<p class="font-bold text-red-500">-RWF 45,800</p>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-xl font-bold mb-4 text-gray-900 dark:text-white">Quick Actions</h2>
+<div class="bg-white dark:bg-gray-900/50 p-6 rounded-xl shadow-sm space-y-4">
+<button class="w-full flex items-center justify-center gap-2 h-12 px-6 bg-primary text-white rounded-lg text-sm font-bold tracking-wide hover:bg-primary/90 transition-colors">
+<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M221.66,133.66l-72,72A8,8,0,0,1,144,208a8,8,0,0,1-5.66-2.34L66.34,133.66a8,8,0,0,1,11.32-11.32L120,164.69V40a8,8,0,0,1,16,0v124.69l42.34-42.35a8,8,0,0,1,11.32,11.32ZM48,104a8,8,0,0,0-8,8v96a8,8,0,0,0,16,0V112A8,8,0,0,0,48,104Zm160,0a8,8,0,0,0-8,8v96a8,8,0,0,0,16,0V112A8,8,0,0,0,208,104Z"></path></svg>
+<span>Transfer Money</span>
+</button>
+<button class="w-full flex items-center justify-center gap-2 h-12 px-6 bg-primary/10 dark:bg-primary/20 text-primary rounded-lg text-sm font-bold tracking-wide hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<svg fill="currentColor" height="20" viewBox="0 0 256 256" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31L188.69,80H160ZM56,216V40h88V88a8,8,0,0,0,8,8h48V216Z"></path></svg>
+<span>Pay Bills</span>
+</button>
+</div>
+</section>
+</div>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IKIMINA eBanking Onboarding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1193d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+            "foreground-light": "#111827",
+            "foreground-dark": "#f9fafb",
+            "subtle-light": "#6b7280",
+            "subtle-dark": "#9ca3af",
+            "input-light": "#e5e7eb",
+            "input-dark": "#1f2937",
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-foreground-light dark:text-foreground-dark">
+<div class="flex flex-col min-h-screen">
+<header class="border-b border-input-light dark:border-input-dark/20">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold tracking-tighter">IKIMINA</h1>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-md space-y-8">
+<div class="text-center">
+<h2 class="text-3xl font-bold tracking-tight text-foreground-light dark:text-foreground-dark">Welcome to IKIMINA</h2>
+<p class="mt-2 text-base text-subtle-light dark:text-subtle-dark">Let's get you set up so you can start banking with ease.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark rounded-xl shadow-sm border border-input-light dark:border-input-dark/20 p-6 sm:p-8 space-y-6">
+<div>
+<div class="flex justify-between mb-2">
+<p class="text-sm font-medium text-subtle-light dark:text-subtle-dark">Step 1 of 4</p>
+<p class="text-sm font-medium text-foreground-light dark:text-foreground-dark">25%</p>
+</div>
+<div class="w-full bg-input-light dark:bg-input-dark rounded-full h-2">
+<div class="bg-primary h-2 rounded-full" style="width: 25%"></div>
+</div>
+</div>
+<div class="space-y-6">
+<div>
+<label class="sr-only" for="email">Email address</label>
+<input autocomplete="email" class="appearance-none relative block w-full px-4 py-3 border border-input-light dark:border-input-dark bg-transparent placeholder-subtle-light dark:placeholder-subtle-dark text-foreground-light dark:text-foreground-dark rounded-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-primary focus:border-primary" id="email" name="email" placeholder="Enter your email" required="" type="email"/>
+</div>
+<div>
+<button class="group relative w-full flex justify-center py-3 px-4 border border-transparent text-base font-semibold rounded-lg text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-primary" type="submit">
+                Next
+              </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

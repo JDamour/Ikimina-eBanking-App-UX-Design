@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IKIMINA eBanking - Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1193d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+            "foreground-light": "#1f2937",
+            "foreground-dark": "#f9fafb",
+            "border-light": "#e5e7eb",
+            "border-dark": "#374151"
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .radio-custom:checked {
+      background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='%23ffffff' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e");
+    }
+  </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-foreground-light dark:text-foreground-dark">
+<div class="flex flex-col min-h-screen">
+<header class="border-b border-border-light dark:border-border-dark">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-3">
+<div class="w-6 h-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold text-foreground-light dark:text-foreground-dark">IKIMINA</h1>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-lg space-y-8">
+<div>
+<h2 class="text-3xl font-bold tracking-tight text-center text-foreground-light dark:text-foreground-dark">Language and Voice</h2>
+<p class="mt-2 text-center text-sm text-foreground-light/70 dark:text-foreground-dark/70">
+            Choose your preferred language and voice for the app.
+          </p>
+</div>
+<div class="bg-white dark:bg-background-dark/50 p-6 sm:p-8 rounded-xl border border-border-light dark:border-border-dark shadow-sm space-y-8">
+<fieldset>
+<legend class="text-lg font-medium text-foreground-light dark:text-foreground-dark">Language</legend>
+<div class="mt-4 space-y-4">
+<label class="flex items-center justify-between p-4 rounded-lg border border-border-light dark:border-border-dark cursor-pointer has-[:checked]:bg-primary/10 has-[:checked]:border-primary dark:has-[:checked]:bg-primary/20">
+<span class="text-sm font-medium text-foreground-light dark:text-foreground-dark">English</span>
+<input checked="" class="radio-custom h-5 w-5 appearance-none rounded-full border-2 border-border-light dark:border-border-dark bg-transparent checked:bg-primary checked:border-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark transition-all" name="language" type="radio" value="english"/>
+</label>
+<label class="flex items-center justify-between p-4 rounded-lg border border-border-light dark:border-border-dark cursor-pointer has-[:checked]:bg-primary/10 has-[:checked]:border-primary dark:has-[:checked]:bg-primary/20">
+<span class="text-sm font-medium text-foreground-light dark:text-foreground-dark">French</span>
+<input class="radio-custom h-5 w-5 appearance-none rounded-full border-2 border-border-light dark:border-border-dark bg-transparent checked:bg-primary checked:border-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark transition-all" name="language" type="radio" value="french"/>
+</label>
+<label class="flex items-center justify-between p-4 rounded-lg border border-border-light dark:border-border-dark cursor-pointer has-[:checked]:bg-primary/10 has-[:checked]:border-primary dark:has-[:checked]:bg-primary/20">
+<span class="text-sm font-medium text-foreground-light dark:text-foreground-dark">Spanish</span>
+<input class="radio-custom h-5 w-5 appearance-none rounded-full border-2 border-border-light dark:border-border-dark bg-transparent checked:bg-primary checked:border-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark transition-all" name="language" type="radio" value="spanish"/>
+</label>
+</div>
+</fieldset>
+<fieldset>
+<legend class="text-lg font-medium text-foreground-light dark:text-foreground-dark">Voice</legend>
+<div class="mt-4 space-y-4">
+<label class="flex items-center justify-between p-4 rounded-lg border border-border-light dark:border-border-dark cursor-pointer has-[:checked]:bg-primary/10 has-[:checked]:border-primary dark:has-[:checked]:bg-primary/20">
+<span class="text-sm font-medium text-foreground-light dark:text-foreground-dark">Female</span>
+<input checked="" class="radio-custom h-5 w-5 appearance-none rounded-full border-2 border-border-light dark:border-border-dark bg-transparent checked:bg-primary checked:border-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark transition-all" name="voice" type="radio" value="female"/>
+</label>
+<label class="flex items-center justify-between p-4 rounded-lg border border-border-light dark:border-border-dark cursor-pointer has-[:checked]:bg-primary/10 has-[:checked]:border-primary dark:has-[:checked]:bg-primary/20">
+<span class="text-sm font-medium text-foreground-light dark:text-foreground-dark">Male</span>
+<input class="radio-custom h-5 w-5 appearance-none rounded-full border-2 border-border-light dark:border-border-dark bg-transparent checked:bg-primary checked:border-primary focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark transition-all" name="voice" type="radio" value="male"/>
+</label>
+</div>
+</fieldset>
+</div>
+<div class="flex justify-end">
+<button class="w-full sm:w-auto flex justify-center py-3 px-6 border border-transparent rounded-lg shadow-sm text-sm font-bold text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark transition-colors" type="submit">
+            Save Changes
+          </button>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

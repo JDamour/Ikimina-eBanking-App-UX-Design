@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IKIMINA eBanking - Settings</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .form-select {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+        background-position: right 0.5rem center;
+        background-repeat: no-repeat;
+        background-size: 1.5em 1.5em;
+        padding-right: 2.5rem;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex h-full min-h-screen w-full flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-gray-200/80 dark:border-gray-700/50 px-10 py-3 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="h-8 w-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold text-gray-900 dark:text-white">
+            IKIMINA
+          </h2>
+</div>
+<nav class="hidden md:flex flex-1 justify-center items-center gap-8">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Accounts</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Payments</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Cards</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Loans</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Investments</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-gray-100 dark:bg-gray-800/50 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-700/80 transition-colors">
+<svg fill="currentColor" height="20px" viewBox="0 0 256 256" width="20px" xmlns="http://www.w3.org/2000/svg">
+<path d="M221.8,175.94C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H88.81a40,40,0,0,0,78.38,0H208a16,16,0,0,0,13.8-24.06ZM128,216a24,24,0,0,1-22.62-16h45.24A24,24,0,0,1,128,216ZM48,184c7.7-13.24,16-43.92,16-80a64,64,0,1,1,128,0c0,36.05,8.28,66.73,16,80Z"></path>
+</svg>
+</button>
+<div class="aspect-square w-10 rounded-full bg-cover bg-center bg-no-repeat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBkeLkg6SteB9R7TR7iNXPXhV1B2_3rvs8whSKlsaRgY5e0kZnWQRqeFrFQT3VyRJwWb2Z9EP1y48SOE1tupyCOZchzuEL3YNz5KBnHOYGJgVOnuCg0FU2_4oHLJ8LQiNpT_LBS_2JlRBbLPkEhunIy96VZbUh6W1apqT8fYqUp_pygff0YWCf1xz-M4MwGKKvUJAUnwl3secL8IFvKmTa3R2MEv-viFJNH4QTi1uOVvcY6FlEwP0DIYTBFK14cwodIJtxZU4j8ahk");'></div>
+</div>
+</header>
+<main class="flex-1 px-4 py-10 sm:px-6 lg:px-8">
+<div class="mx-auto max-w-4xl">
+<div class="mb-8">
+<h1 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Settings</h1>
+<p class="mt-2 text-sm text-gray-600 dark:text-gray-400">Manage your application preferences and settings.</p>
+</div>
+<div class="space-y-12">
+<section>
+<h2 class="text-xl font-semibold text-gray-900 dark:text-white border-b border-gray-200/80 dark:border-gray-700/50 pb-4">Notifications</h2>
+<div class="mt-6 space-y-6">
+<div class="flex items-center justify-between rounded-lg p-4 bg-white/50 dark:bg-black/10">
+<div>
+<p class="font-medium text-gray-900 dark:text-white">Push Notifications</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Receive alerts for transactions, updates, and security.</p>
+</div>
+<label class="relative inline-flex cursor-pointer items-center">
+<input class="peer sr-only" type="checkbox" value=""/>
+<div class="h-6 w-11 rounded-full bg-gray-200 dark:bg-gray-700 peer-checked:bg-primary after:absolute after:top-0.5 after:left-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 dark:after:border-gray-600 after:bg-white after:transition-all after:content-[''] peer-checked:after:translate-x-full peer-checked:after:border-white"></div>
+</label>
+</div>
+<div class="flex items-center justify-between rounded-lg p-4 bg-white/50 dark:bg-black/10">
+<div>
+<p class="font-medium text-gray-900 dark:text-white">Email Notifications</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Get emails for important activities and statements.</p>
+</div>
+<label class="relative inline-flex cursor-pointer items-center">
+<input checked="" class="peer sr-only" type="checkbox" value=""/>
+<div class="h-6 w-11 rounded-full bg-gray-200 dark:bg-gray-700 peer-checked:bg-primary after:absolute after:top-0.5 after:left-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 dark:after:border-gray-600 after:bg-white after:transition-all after:content-[''] peer-checked:after:translate-x-full peer-checked:after:border-white"></div>
+</label>
+</div>
+</div>
+</section>
+<section>
+<h2 class="text-xl font-semibold text-gray-900 dark:text-white border-b border-gray-200/80 dark:border-gray-700/50 pb-4">Appearance</h2>
+<div class="mt-6">
+<fieldset>
+<legend class="sr-only">Theme selection</legend>
+<div class="grid grid-cols-3 gap-4">
+<label class="relative flex cursor-pointer flex-col items-center justify-center rounded-lg border-2 border-gray-200 dark:border-gray-700 p-4 hover:bg-gray-50 dark:hover:bg-gray-800/50 has-[:checked]:border-primary has-[:checked]:bg-primary/10">
+<input class="sr-only" name="theme-setting" type="radio" value="light"/>
+<div class="flex h-12 w-20 items-center justify-center rounded-md bg-background-light border border-gray-300">
+<span class="text-gray-800">Light</span>
+</div>
+<p class="mt-2 text-sm font-medium text-gray-900 dark:text-white">Light</p>
+</label>
+<label class="relative flex cursor-pointer flex-col items-center justify-center rounded-lg border-2 border-gray-200 dark:border-gray-700 p-4 hover:bg-gray-50 dark:hover:bg-gray-800/50 has-[:checked]:border-primary has-[:checked]:bg-primary/10">
+<input checked="" class="sr-only" name="theme-setting" type="radio" value="dark"/>
+<div class="flex h-12 w-20 items-center justify-center rounded-md bg-background-dark border border-gray-600">
+<span class="text-white">Dark</span>
+</div>
+<p class="mt-2 text-sm font-medium text-gray-900 dark:text-white">Dark</p>
+</label>
+<label class="relative flex cursor-pointer flex-col items-center justify-center rounded-lg border-2 border-gray-200 dark:border-gray-700 p-4 hover:bg-gray-50 dark:hover:bg-gray-800/50 has-[:checked]:border-primary has-[:checked]:bg-primary/10">
+<input class="sr-only" name="theme-setting" type="radio" value="contrast"/>
+<div class="flex h-12 w-20 items-center justify-center rounded-md bg-black border border-white">
+<span class="text-white">Contrast</span>
+</div>
+<p class="mt-2 text-sm font-medium text-gray-900 dark:text-white">High Contrast</p>
+</label>
+</div>
+</fieldset>
+</div>
+</section>
+<section>
+<h2 class="text-xl font-semibold text-gray-900 dark:text-white border-b border-gray-200/80 dark:border-gray-700/50 pb-4">Language</h2>
+<div class="mt-6 max-w-xs">
+<label class="sr-only" for="language-select">Select language</label>
+<select class="form-select w-full rounded-lg border-gray-300 bg-white dark:bg-gray-800 dark:border-gray-600 focus:border-primary focus:ring-primary dark:text-white" id="language-select">
+<option>English</option>
+<option>Français</option>
+<option>Español</option>
+<option>Kinyarwanda</option>
+</select>
+</div>
+</section>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<title>IKIMINA eBanking - Send Money</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-black/10 dark:border-white/10 px-10 py-4">
+<div class="flex items-center gap-4 text-slate-800 dark:text-white">
+<div class="w-8 h-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">IKIMINA</h2>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-black/5 dark:bg-white/10 text-slate-600 dark:text-slate-300 hover:bg-black/10 dark:hover:bg-white/20">
+<span class="material-symbols-outlined"> notifications </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCMlUZWXv_A-ODe3Hq_qwR6PvhJUMSEeht9sNH0AD8J4ULqk2reTGeuzbccMY5BIKiTk3qVP9R0Pb-b-GBWhlCeY5nMlX5V4AfvbNXigxrEtYgZ5DFfA6_3ap_X3CZowbw2t0VeMbWdXeP5VzfMO4M92ILPzi6yLN2buRFAeF4QpSHlBv0zXoasVT4J_znHIWTcI4F1i0D2n0LCv_QURDR4uwxcLFV0eE3uxjlzuNKpt40sTyE57B46vQCSAWE8a4X3dzMZVMMu04g");'></div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-10 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-2xl">
+<div class="mb-8 text-center">
+<h1 class="text-4xl font-bold tracking-tighter text-slate-900 dark:text-white">Send Money</h1>
+<p class="mt-2 text-lg text-slate-600 dark:text-slate-400">Select a recipient from your contacts or add a new one.</p>
+</div>
+<div class="space-y-6">
+<div>
+<h3 class="px-2 text-sm font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">New Recipient</h3>
+<div class="mt-2">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 dark:text-slate-500"> call </span>
+<input class="w-full rounded-lg bg-white dark:bg-slate-800/50 py-4 pl-12 pr-4 text-base text-slate-800 dark:text-white placeholder-slate-500 dark:placeholder-slate-400 focus:ring-primary focus:border-primary" placeholder="Enter Rwandan MTN or Airtel number" type="tel"/>
+</div>
+</div>
+</div>
+<div>
+<h3 class="px-2 text-sm font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Contacts</h3>
+<div class="mt-2 space-y-2">
+<a class="group flex items-center gap-4 rounded-lg bg-white dark:bg-slate-800/50 p-4 transition-all hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<div class="relative shrink-0">
+<div class="h-12 w-12 shrink-0 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCp1j03wqLgo81ax1tJavgkJJaa4zIUFe64XSsGxtVtAk_Boaql1K5_7hHdiUENeudIRkHSXzRUb2wYOCDePr0k31TiB5WurJuZ6TAVGAxIzoG02h0OtH1w5sfoS8DybmWZK19aKnXLXyr4rEjSI1VbaZsFVw-iRF5fWIvSIuLqPmjie57ERHR9jCs3T2APcqMiqfxSl63Q8-Xbn_kBVl7Wwys3OU5kzFeM018O2k2OZaQWPRo-z_tK1zppX0fxHaOSX-ZgrQKvYOU");'></div>
+<div class="absolute bottom-0 right-0 h-5 w-5 rounded-full border-2 border-white dark:border-slate-800/50 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAKCahAegbi5nxHteDxmftTuIVDwRfBLbyh3UZzqAw8zMtaQlXWyk2AoZ6xjzhkANKUrozthTWg7efsE_KyRK8ifMawsnaLiFjX_qLJc-p7U7vbLbCSefpzRiOiAzfujmYcbwMHYhAsfcX4_h2dp1hm6BqhrKw89l5ti0-lJtCqoSD0lslvY71Ejy8BVpdgn3dntVp66TY-U-K0vv7rFjnugT9Bc7O8Z2ia5Uz0Bu3sqYYai2OGufi6I0HkUFV45FeBxRKh32UGeWc")'></div>
+</div>
+<div class="flex-1">
+<p class="text-base font-semibold text-slate-800 dark:text-white">Uwacu Diane</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">078 123 4567</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500 opacity-0 group-hover:opacity-100 transition-opacity"> chevron_right </span>
+</a>
+<a class="group flex items-center gap-4 rounded-lg bg-white dark:bg-slate-800/50 p-4 transition-all hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<div class="relative shrink-0">
+<div class="h-12 w-12 shrink-0 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAf6JhD_sNWacqey3w642-KzN0yKhbV46BGtKtUhyPwK7O_dlH-6rV5Hd9LdAFjdrIpIZ79cqgNBqf5yZXZFgF4W8wtB7IIcFbjVVNirGdhtEEbt2bMiIJEnaXEor52MrJBYCnWOwaBVfupErxnjaI3FBIBvzN9SJtYBNptRvPf_jAfyvEtOn5LLAA_N71RinZpuZPNP14KsHdrEHYN22VVH0ZRU1g5Hi1-j1VTJICCQE3O5vyIjweUuavM4jsKWI3-_b5wICYR7Ko");'></div>
+<div class="absolute bottom-0 right-0 h-5 w-5 rounded-full border-2 border-white dark:border-slate-800/50 bg-contain bg-center bg-no-repeat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAKCahAegbi5nxHteDxmftTuIVDwRfBLbyh3UZzqAw8zMtaQlXWyk2AoZ6xjzhkANKUrozthTWg7efsE_KyRK8ifMawsnaLiFjX_qLJc-p7U7vbLbCSefpzRiOiAzfujmYcbwMHYhAsfcX4_h2dp1hm6BqhrKw89l5ti0-lJtCqoSD0lslvY71Ejy8BVpdgn3dntVp66TY-U-K0vv7rFjnugT9Bc7O8Z2ia5Uz0Bu3sqYYai2OGufi6I0HkUFV45FeBxRKh32UGeWc")'></div>
+</div>
+<div class="flex-1">
+<p class="text-base font-semibold text-slate-800 dark:text-white">Gatete Jean</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">073 987 6543</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500 opacity-0 group-hover:opacity-100 transition-opacity"> chevron_right </span>
+</a>
+<a class="group flex items-center gap-4 rounded-lg bg-white dark:bg-slate-800/50 p-4 transition-all hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<div class="relative shrink-0">
+<div class="h-12 w-12 shrink-0 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBpWzYAggwTO4Azrh8919xRJw3mBtrXMxFjQ-0ViIyeyYsnqICbQ3LDvaOHsyfmWdtyW-EJ9E_SjRfUMSl9tlRPraBR7AZxaijslmTqrC7S4B9GWLj8n_BqX-tPMYTFiEmhe3uHtbKxv2lAft3nYUGkzGR_CdOiOgmQWCf0HAtzIfZCiwUBiYwcHQ6NiCQaSl5Fu1ZK7BW7rVObDkuZ33pEiQbnE6lMCYSthalN3U5uoY8UjLJ0SL7-B5nAfJvcFG0w9SA_oFdXUh0");'></div>
+<div class="absolute bottom-0 right-0 h-5 w-5 rounded-full border-2 border-white dark:border-slate-800/50 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAKCahAegbi5nxHteDxmftTuIVDwRfBLbyh3UZzqAw8zMtaQlXWyk2AoZ6xjzhkANKUrozthTWg7efsE_KyRK8ifMawsnaLiFjX_qLJc-p7U7vbLbCSefpzRiOiAzfujmYcbwMHYhAsfcX4_h2dp1hm6BqhrKw89l5ti0-lJtCqoSD0lslvY71Ejy8BVpdgn3dntVp66TY-U-K0vv7rFjnugT9Bc7O8Z2ia5Uz0Bu3sqYYai2OGufi6I0HkUFV45FeBxRKh32UGeWc")'></div>
+</div>
+<div class="flex-1">
+<p class="text-base font-semibold text-slate-800 dark:text-white">Mutesi Aline</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">078 555 1234</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500 opacity-0 group-hover:opacity-100 transition-opacity"> chevron_right </span>
+</a>
+<a class="group flex items-center gap-4 rounded-lg bg-white dark:bg-slate-800/50 p-4 transition-all hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<div class="relative shrink-0">
+<div class="h-12 w-12 shrink-0 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDo__IWeVQ0j5zVpSFgzS_EHBZTxiQ1YcFU1kAUXZKaetT1X4Yz9Ro9fcGbCzmLIb5X89IThOLqIz_HBCp1MpHhejfjhbSbHcwQbd8Z8xOHNnXi5r6P9zhIf1TS95b4NZrEjZxGGtrtJiSScrGCjZAbWOPgL1vT7pvW_GDTBQU7dbdh22jbepts6S-zITNzYbu6HLkvrWREV58J5L1d6i92xEfw8vJELKgzlBukxYMmuzmSBkpUJ06UBRFmUucRST3Vyl7GH9FFS1A");'></div>
+<div class="absolute bottom-0 right-0 h-5 w-5 rounded-full border-2 border-white dark:border-slate-800/50 bg-contain bg-center bg-no-repeat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAKCahAegbi5nxHteDxmftTuIVDwRfBLbyh3UZzqAw8zMtaQlXWyk2AoZ6xjzhkANKUrozthTWg7efsE_KyRK8ifMawsnaLiFjX_qLJc-p7U7vbLbCSefpzRiOiAzfujmYcbwMHYhAsfcX4_h2dp1hm6BqhrKw89l5ti0-lJtCqoSD0lslvY71Ejy8BVpdgn3dntVp66TY-U-K0vv7rFjnugT9Bc7O8Z2ia5Uz0Bu3sqYYai2OGufi6I0HkUFV45FeBxRKh32UGeWc")'></div>
+</div>
+<div class="flex-1">
+<p class="text-base font-semibold text-slate-800 dark:text-white">Mugabo David</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">073 111 2233</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500 opacity-0 group-hover:opacity-100 transition-opacity"> chevron_right </span>
+</a>
+<a class="group flex items-center gap-4 rounded-lg bg-white dark:bg-slate-800/50 p-4 transition-all hover:bg-primary/10 dark:hover:bg-primary/20" href="#">
+<div class="relative shrink-0">
+<div class="h-12 w-12 shrink-0 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAY5S_jsswVhKeBw9eKaCkaqic28NNNVtz5EGRnY8Q8IaEAIwqS4Yy2_VfAXB3rKbTwyXfGsQ6rqC6Q-GUiH8WKGg2iNXbaO1WuDIrgIXpVEi8hPIJM1xJYrcj0Wlc2ZZnevt46hsmUiLqSG7x7OArHfv2LFz5CayRSozxNtS2OXdlAkR9yoxeTRjNk2XSCXM-mPuDMCOIk2RpNPkaw4o45bSK6C6lmIQTPqkYjyHhbeAdePBgZSpRzUCqMG-PTy4gTEKOCbiZLZhg");'></div>
+<div class="absolute bottom-0 right-0 h-5 w-5 rounded-full border-2 border-white dark:border-slate-800/50 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAKCahAegbi5nxHteDxmftTuIVDwRfBLbyh3UZzqAw8zMtaQlXWyk2AoZ6xjzhkANKUrozthTWg7efsE_KyRK8ifMawsnaLiFjX_qLJc-p7U7vbLbCSefpzRiOiAzfujmYcbwMHYhAsfcX4_h2dp1hm6BqhrKw89l5ti0-lJtCqoSD0lslvY71Ejy8BVpdgn3dntVp66TY-U-K0vv7rFjnugT9Bc7O8Z2ia5Uz0Bu3sqYYai2OGufi6I0HkUFV45FeBxRKh32UGeWc")'></div>
+</div>
+<div class="flex-1">
+<p class="text-base font-semibold text-slate-800 dark:text-white">Keza Grace</p>
+<p class="text-sm text-slate-500 dark:text-slate-400">078 444 5566</p>
+</div>
+<span class="material-symbols-outlined text-slate-400 dark:text-slate-500 opacity-0 group-hover:opacity-100 transition-opacity"> chevron_right </span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden text-slate-800 dark:text-slate-200">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-slate-200/80 px-10 py-4 dark:border-slate-800/80">
+<div class="flex items-center gap-4">
+<div class="h-8 w-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold">IKIMINA eBanking</h2>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium hover:text-primary" href="#">Accounts</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Payments</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Cards</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Loans</a>
+<a class="text-sm font-medium hover:text-primary" href="#">Investments</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="aspect-square w-10 rounded-full bg-cover bg-center bg-no-repeat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBNGgbLxNIVAR2_UPw_5mDHY_nqqB5_EOFmCK-ORf1S1WPZMR5SG6YXSVWE90zGqVZsazZRvF2YacNpRKQp6Xkopnt9USMZZJVMang-sVIvYYqYkzq7ho6tVVP5RYoTf-AeTtmTDwGmgzLlRjwVTxtWZaZCYB3PhnFP_9sUQ77HjB8e-kpcYTo5uhyVBX7kzEdJscfNknZs5ezBAEGHHB3t4xKcHucRLRdajYAcTB992u1mBUA_ydjZbNkuZ1Ci-UI5jQo0D4e-e1A");'></div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-16">
+<div class="w-full max-w-2xl px-4">
+<div class="mb-8">
+<h1 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Security Settings</h1>
+<p class="mt-1 text-slate-600 dark:text-slate-400">Manage your session and auto-lock preferences.</p>
+</div>
+<div class="space-y-12">
+<section>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white">Session Timeout</h3>
+<p class="mt-1 text-slate-600 dark:text-slate-400">Choose how long you can be inactive before being automatically logged out for security reasons.</p>
+<div class="mt-6 space-y-4">
+<label class="flex cursor-pointer items-center justify-between rounded-lg border border-slate-200 p-4 has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary dark:border-slate-800">
+<span class="text-sm font-medium">5 minutes</span>
+<input checked="" class="h-4 w-4 border-slate-300 bg-transparent text-primary focus:ring-primary focus:ring-offset-background-light dark:border-slate-700 dark:focus:ring-offset-background-dark" name="session-timeout" type="radio"/>
+</label>
+<label class="flex cursor-pointer items-center justify-between rounded-lg border border-slate-200 p-4 has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary dark:border-slate-800">
+<span class="text-sm font-medium">10 minutes</span>
+<input class="h-4 w-4 border-slate-300 bg-transparent text-primary focus:ring-primary focus:ring-offset-background-light dark:border-slate-700 dark:focus:ring-offset-background-dark" name="session-timeout" type="radio"/>
+</label>
+<label class="flex cursor-pointer items-center justify-between rounded-lg border border-slate-200 p-4 has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary dark:border-slate-800">
+<span class="text-sm font-medium">15 minutes</span>
+<input class="h-4 w-4 border-slate-300 bg-transparent text-primary focus:ring-primary focus:ring-offset-background-light dark:border-slate-700 dark:focus:ring-offset-background-dark" name="session-timeout" type="radio"/>
+</label>
+<label class="flex cursor-pointer items-center justify-between rounded-lg border border-slate-200 p-4 has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary dark:border-slate-800">
+<span class="text-sm font-medium">30 minutes</span>
+<input class="h-4 w-4 border-slate-300 bg-transparent text-primary focus:ring-primary focus:ring-offset-background-light dark:border-slate-700 dark:focus:ring-offset-background-dark" name="session-timeout" type="radio"/>
+</label>
+</div>
+</section>
+<section>
+<h3 class="text-lg font-bold text-slate-900 dark:text-white">Auto-Lock</h3>
+<p class="mt-1 text-slate-600 dark:text-slate-400">Set the duration after which the app will automatically lock if you leave it open.</p>
+<div class="mt-6 space-y-4">
+<label class="flex cursor-pointer items-center justify-between rounded-lg border border-slate-200 p-4 has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary dark:border-slate-800">
+<span class="text-sm font-medium">Immediately</span>
+<input checked="" class="h-4 w-4 border-slate-300 bg-transparent text-primary focus:ring-primary focus:ring-offset-background-light dark:border-slate-700 dark:focus:ring-offset-background-dark" name="auto-lock" type="radio"/>
+</label>
+<label class="flex cursor-pointer items-center justify-between rounded-lg border border-slate-200 p-4 has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary dark:border-slate-800">
+<span class="text-sm font-medium">1 minute</span>
+<input class="h-4 w-4 border-slate-300 bg-transparent text-primary focus:ring-primary focus:ring-offset-background-light dark:border-slate-700 dark:focus:ring-offset-background-dark" name="auto-lock" type="radio"/>
+</label>
+<label class="flex cursor-pointer items-center justify-between rounded-lg border border-slate-200 p-4 has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary dark:border-slate-800">
+<span class="text-sm font-medium">5 minutes</span>
+<input class="h-4 w-4 border-slate-300 bg-transparent text-primary focus:ring-primary focus:ring-offset-background-light dark:border-slate-700 dark:focus:ring-offset-background-dark" name="auto-lock" type="radio"/>
+</label>
+<label class="flex cursor-pointer items-center justify-between rounded-lg border border-slate-200 p-4 has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary dark:border-slate-800">
+<span class="text-sm font-medium">10 minutes</span>
+<input class="h-4 w-4 border-slate-300 bg-transparent text-primary focus:ring-primary focus:ring-offset-background-light dark:border-slate-700 dark:focus:ring-offset-background-dark" name="auto-lock" type="radio"/>
+</label>
+</div>
+</section>
+</div>
+<div class="mt-12 flex justify-end">
+<button class="flex h-10 items-center justify-center rounded-lg bg-primary px-6 text-sm font-bold text-white shadow-sm hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark">
+              Save Changes
+            </button>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

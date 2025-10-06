@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>IKIMINA eBanking - Payments &amp; Transfers</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter:wght@400;500;700;900&amp;family=Noto+Sans:wght@400;500;700;900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px"
+            },
+          },
+        },
+      };
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col min-h-screen">
+<header class="bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-10">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-4">
+<div class="text-primary size-7">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold text-slate-800 dark:text-white">IKIMINA</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Accounts</a>
+<a class="text-sm font-medium text-primary dark:text-primary" href="#">Payments</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Loans</a>
+<a class="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Support</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="relative rounded-full p-2 text-slate-600 dark:text-slate-300 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined"> notifications </span>
+<span class="absolute top-1 right-1 block h-2 w-2 rounded-full bg-red-500"></span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBl6LKfVTIUYI2_ber24AIHXzlPY5xgYmYTE5uLA39d0KzdHH-gj7d8nyDsIgV5vXpwVKRONUQN664sGreDDpW8TG9-cfqaR--Xzwl62lXtSvHaCyRH1fSua-xsw06aERg-LVQ_NKHUN_l1qGEhZnaiPQvWsi45fgNjFb1BE00MDtDu06yhcyJFaxzc6OyOGKi-MSzWVp2W3HcBZ3Ox9gf6D8Ag7lOGID0zaBeFuUG8Ly55WagEBzm2ZGBrXk9_8Eck0tP8cv5RVTQ");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="max-w-4xl mx-auto">
+<div class="mb-8">
+<h1 class="text-4xl font-bold text-slate-900 dark:text-white">Payments &amp; Transfers</h1>
+<p class="text-slate-500 dark:text-slate-400 mt-2">Easily manage your payments, transfers, and view transaction history.</p>
+</div>
+<div class="mb-10">
+<h3 class="text-xl font-bold text-slate-800 dark:text-white mb-4">Quick Actions</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+<button class="flex flex-col items-center justify-center gap-2 p-4 rounded-lg bg-white dark:bg-slate-800/50 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl"> qr_code_scanner </span>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-200">Pay with QR</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 p-4 rounded-lg bg-white dark:bg-slate-800/50 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl"> nfc </span>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-200">Tap to Pay</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 p-4 rounded-lg bg-white dark:bg-slate-800/50 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl"> event </span>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-200">Schedule</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 p-4 rounded-lg bg-white dark:bg-slate-800/50 hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl"> send </span>
+<span class="text-sm font-medium text-slate-700 dark:text-slate-200">Send Money</span>
+</button>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-xl font-bold text-slate-800 dark:text-white">Recent Transactions</h3>
+<a class="text-sm font-medium text-primary hover:underline" href="#">View All</a>
+</div>
+<div class="bg-white dark:bg-slate-800/50 rounded-lg shadow-sm overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-sm text-left text-slate-500 dark:text-slate-400">
+<thead class="text-xs text-slate-700 dark:text-slate-300 uppercase bg-slate-50 dark:bg-slate-700/50">
+<tr>
+<th class="px-6 py-3" scope="col">Date</th>
+<th class="px-6 py-3" scope="col">Description</th>
+<th class="px-6 py-3 text-right" scope="col">Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr class="bg-white dark:bg-slate-800/50 border-b dark:border-slate-700">
+<td class="px-6 py-4 font-medium text-slate-900 dark:text-white whitespace-nowrap">2023-11-15</td>
+<td class="px-6 py-4">Payment to Gasabo Market</td>
+<td class="px-6 py-4 text-right font-medium text-red-500">-15,000 RWF</td>
+</tr>
+<tr class="bg-slate-50 dark:bg-slate-900/50 border-b dark:border-slate-700">
+<td class="px-6 py-4 font-medium text-slate-900 dark:text-white whitespace-nowrap">2023-11-14</td>
+<td class="px-6 py-4">Transfer from Jeanette</td>
+<td class="px-6 py-4 text-right font-medium text-green-500">+20,000 RWF</td>
+</tr>
+<tr class="bg-white dark:bg-slate-800/50 border-b dark:border-slate-700">
+<td class="px-6 py-4 font-medium text-slate-900 dark:text-white whitespace-nowrap">2023-11-12</td>
+<td class="px-6 py-4">Payment to Kigali Water</td>
+<td class="px-6 py-4 text-right font-medium text-red-500">-5,000 RWF</td>
+</tr>
+<tr class="bg-slate-50 dark:bg-slate-900/50 border-b dark:border-slate-700">
+<td class="px-6 py-4 font-medium text-slate-900 dark:text-white whitespace-nowrap">2023-11-10</td>
+<td class="px-6 py-4">Transfer to Savings Account</td>
+<td class="px-6 py-4 text-right font-medium text-red-500">-10,000 RWF</td>
+</tr>
+<tr class="bg-white dark:bg-slate-800/50">
+<td class="px-6 py-4 font-medium text-slate-900 dark:text-white whitespace-nowrap">2023-11-08</td>
+<td class="px-6 py-4">Payment from Employer</td>
+<td class="px-6 py-4 text-right font-medium text-green-500">+50,000 RWF</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

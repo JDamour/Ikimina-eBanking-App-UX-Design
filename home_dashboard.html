@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IKIMINA eBanking</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen flex-col">
+<header class="flex items-center justify-between border-b border-gray-200/50 dark:border-gray-700/50 px-6 py-4 lg:px-10">
+<div class="flex items-center gap-3">
+<div class="text-primary w-8 h-8">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">IKIMINA eBanking</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-background-light hover:bg-primary/10 dark:bg-background-dark dark:hover:bg-primary/20 text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined"> notifications </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-10 w-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSSP13l_0H8x9oAkjR5w2ZdJaNl3OhdGdGCblrJ4Jcn0AtK5TIv3o9LKGK2xYYti0Q1uabQkKk2Ne8QZZSgLUhisQKcsu2CtwtB-jjPN4RtpZo97WErgggfFPCbSSR2I858rJyvluF4Em6t4KvMyn49kB53G-1-YZw1sOuHhj3Yf11FZsYOK4xZxdt-PankgC4yQx8mOAcOOgv4M8CPaPFVWF3CjEeKWDJugtCy4R_TG2OgrEYCqqTI_wb6Mz-vghSwAXallaVe58");'></div>
+</div>
+</header>
+<main class="flex-1 px-4 py-8 sm:px-6 lg:px-40">
+<div class="mx-auto max-w-5xl">
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-8">Overview</h2>
+<div class="mb-10">
+<div class="relative rounded-xl overflow-hidden bg-cover bg-center text-white p-6 shadow-lg min-h-[220px] flex flex-col justify-end" style='background-image: linear-gradient(to top, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.1) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDoYqVOnhtRnj7gl2_hcN5pCObjB7gIxKkSVuJe9euKni-cbeppIhKznORt2M2OE96NG5RPHRsF6fg_nZlqBeMBLSiL0oVfEOkHu0FyaOGdLgwjjJ0cRiOIYshG28eUsWN5hOq68pZf9mCaaOL2oOER0u3tSiD0YoGeqBVjgUymfciNSYpfFRTM3dajN5s-pS9clO5Qu0bVaLTugdWGenU8zjY1caSc2db6TCHPT4ad-AUq-Rc1h9KLxsubPwHk7U9zVXGmk32QGH0");'>
+<div class="z-10">
+<p class="text-lg font-medium opacity-80">Total Balance</p>
+<p class="text-4xl font-bold tracking-tight">RWF 1,234,567.89</p>
+</div>
+</div>
+</div>
+<div class="mb-10">
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Quick Actions</h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+<button class="flex items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-white shadow-sm transition-transform hover:scale-105">
+<span class="material-symbols-outlined"> send </span>
+<span>Send Money</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-white shadow-sm transition-transform hover:scale-105">
+<span class="material-symbols-outlined"> receipt_long </span>
+<span>Pay Bills</span>
+</button>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-white shadow-sm transition-transform hover:scale-105">
+<span class="material-symbols-outlined"> savings </span>
+<span>Request Loan</span>
+</button>
+</div>
+</div>
+<div>
+<h3 class="text-xl font-bold text-gray-900 dark:text-white mb-4">Recent Transactions</h3>
+<div class="space-y-2">
+<div class="flex items-center justify-between rounded-lg bg-white dark:bg-background-dark/50 p-4">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined"> local_gas_station </span>
+</div>
+<div>
+<p class="font-semibold text-gray-900 dark:text-white">Gas Bill</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Payment</p>
+</div>
+</div>
+<p class="font-medium text-red-500">-RWF 15,000</p>
+</div>
+<div class="flex items-center justify-between rounded-lg bg-white dark:bg-background-dark/50 p-4">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined"> person </span>
+</div>
+<div>
+<p class="font-semibold text-gray-900 dark:text-white">To Jean</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Transfer</p>
+</div>
+</div>
+<p class="font-medium text-red-500">-RWF 20,000</p>
+</div>
+<div class="flex items-center justify-between rounded-lg bg-white dark:bg-background-dark/50 p-4">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-green-500/10 text-green-600 dark:text-green-400">
+<span class="material-symbols-outlined"> account_balance_wallet </span>
+</div>
+<div>
+<p class="font-semibold text-gray-900 dark:text-white">Salary</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Deposit</p>
+</div>
+</div>
+<p class="font-medium text-green-500">+RWF 100,000</p>
+</div>
+<div class="flex items-center justify-between rounded-lg bg-white dark:bg-background-dark/50 p-4">
+<div class="flex items-center gap-4">
+<div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined"> lightbulb </span>
+</div>
+<div>
+<p class="font-semibold text-gray-900 dark:text-white">Electricity Bill</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Payment</p>
+</div>
+</div>
+<p class="font-medium text-red-500">-RWF 12,000</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

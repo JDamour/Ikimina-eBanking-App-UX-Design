@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<title>IKIMINA eBanking - Security Overview</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1193d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings:
+      'FILL' 0,
+      'wght' 400,
+      'GRAD' 0,
+      'opsz' 24
+    }
+  </style>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-white/10 dark:border-white/10 px-10 py-4">
+<div class="flex items-center gap-3 text-black dark:text-white">
+<div class="w-8 h-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold">IKIMINA eBanking</h2>
+</div>
+<div class="flex items-center gap-6">
+<button class="relative flex items-center justify-center rounded-full h-10 w-10 text-black/60 dark:text-white/60 hover:bg-black/5 dark:hover:bg-white/10">
+<span class="material-symbols-outlined">notifications</span>
+<div class="absolute top-2 right-2.5 w-2 h-2 rounded-full bg-primary ring-2 ring-background-light dark:ring-background-dark"></div>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAyrBeXjJ9NdiC86DTXjXmKf5AKDyN9GyRniX7OmT0yCil7pkkoiwtpGrN1qULbK8umFUkuiY9kF4IleDfaKuKakUFhQy5t1CXPLNrvvjOvdSa4H77EmZglSaKvCJI5KGH-s-lz74vySfwafu19f4H-R7LxvVOxbEuF3HFvAp_3XZ_YwhIKRAI54KESB94Wfito_C43jKYgFZlOXsoqx-qHX-EZdg_RZutxbuZr-SbTZlI6915RgXUuqFpFGAqkZE4CneN8q3SMlQM");'></div>
+</div>
+</header>
+<main class="flex-1 px-4 sm:px-6 lg:px-8 xl:px-40 py-10">
+<div class="mx-auto max-w-4xl">
+<div class="mb-8">
+<h1 class="text-3xl font-bold text-black dark:text-white">Security Overview</h1>
+<p class="mt-1 text-black/60 dark:text-white/60">Manage your account security and monitor recent activity.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-8 items-center bg-white/5 dark:bg-black/10 p-8 rounded-xl border border-white/10 dark:border-white/10 mb-12">
+<div class="lg:col-span-3 space-y-3">
+<h3 class="text-lg font-semibold text-primary">End-to-End Encryption</h3>
+<h2 class="text-2xl font-bold text-black dark:text-white">Your Data is Fully Protected</h2>
+<p class="text-black/60 dark:text-white/60">
+                All your transactions and personal information are encrypted with military-grade security protocols, ensuring complete privacy and protection against unauthorized access.
+              </p>
+</div>
+<div class="lg:col-span-2">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDMKSyC48JBD_7UUHNMhCSsdXX7HGgTBcSgf059TsmKZQB29gHMnvL9ubcumAdbihAJHbljek74ANPhmOatSbAeorzVX7x2HLy2x428kJXfcVTVYRDlxkFK2xQx3qbY3V68xkltRyc9Gcv795sgDvpperzwKfuU7gcT-oM3akHvj-uBQC0FsxDZ6yZJ_MYoVwDNCO4GUPU9C3RsxU_OUdXlegA06CdxKlXr62SVKA34j1adzHz3-izuhtVOToBzWR1GqUuA9D9BNek");'></div>
+</div>
+</div>
+<div class="flex items-center justify-between mb-6">
+<h2 class="text-2xl font-bold text-black dark:text-white">Recent Security Alerts</h2>
+<button class="flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary/80">
+<span>View All Alerts</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="space-y-2">
+<div class="flex items-center gap-4 p-4 rounded-lg bg-white/5 dark:bg-black/10 hover:bg-white/10 dark:hover:bg-black/20 border border-transparent hover:border-white/10 dark:hover:border-white/20 transition-all duration-200">
+<div class="flex items-center justify-center rounded-full bg-primary/10 text-primary shrink-0 size-12">
+<span class="material-symbols-outlined text-red-500">gpp_bad</span>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-black dark:text-white">Suspicious login attempt</p>
+<p class="text-sm text-black/60 dark:text-white/60">From an unrecognized device in London, UK</p>
+</div>
+<p class="text-sm text-black/60 dark:text-white/60">2 hours ago</p>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-lg bg-white/5 dark:bg-black/10 hover:bg-white/10 dark:hover:bg-black/20 border border-transparent hover:border-white/10 dark:hover:border-white/20 transition-all duration-200">
+<div class="flex items-center justify-center rounded-full bg-primary/10 text-primary shrink-0 size-12">
+<span class="material-symbols-outlined text-yellow-500">credit_card_gear</span>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-black dark:text-white">Unusual transaction detected</p>
+<p class="text-sm text-black/60 dark:text-white/60">$1,250.00 to an unknown merchant</p>
+</div>
+<p class="text-sm text-black/60 dark:text-white/60">1 day ago</p>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-lg bg-white/5 dark:bg-black/10 hover:bg-white/10 dark:hover:bg-black/20 border border-transparent hover:border-white/10 dark:hover:border-white/20 transition-all duration-200">
+<div class="flex items-center justify-center rounded-full bg-primary/10 text-primary shrink-0 size-12">
+<span class="material-symbols-outlined text-green-500">verified_user</span>
+</div>
+<div class="flex-1">
+<p class="font-semibold text-black dark:text-white">Password change confirmation</p>
+<p class="text-sm text-black/60 dark:text-white/60">Your password was successfully updated</p>
+</div>
+<p class="text-sm text-black/60 dark:text-white/60">3 days ago</p>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>

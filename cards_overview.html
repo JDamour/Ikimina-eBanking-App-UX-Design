@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>IKIMINA eBanking - Cards</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen w-full flex-col">
+<header class="sticky top-0 z-10 border-b border-gray-200/50 dark:border-gray-700/50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+<div class="flex items-center gap-4 py-4">
+<svg class="h-8 w-8 text-primary" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+<h2 class="text-xl font-bold text-gray-900 dark:text-white">IKIMINA</h2>
+</div>
+<nav class="hidden items-center gap-6 md:flex">
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Dashboard</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Accounts</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Payments</a>
+<a class="text-sm font-medium text-primary dark:text-primary" href="#">Cards</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Loans</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-gray-600 hover:bg-primary/20 dark:bg-primary/20 dark:text-gray-300 dark:hover:bg-primary/30">
+<span class="material-symbols-outlined"> notifications </span>
+</button>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAjd-zQtcVEO9lSW3vH2jbr5qCevS6ZmWLyUrqzQ-MmKNgnnse_JZ8p6J375Vv_fuPtevfsqveHqSirdk3XUj3FEOaROg1YTOt0oWn9bZJ1a6LhjoOchntrRyrDoi2skG1EaWLLah6oufTrDLp89JzjzPvlYx6wscVEMzv7nMuqefNdkQfZPt3LuZk05zVEQBOba0Ed9r9cS5zT1EeuTkHTMqxLPlh39Ucw-8IG4NnAltjIuhAubZWLV5d9ZpkSgoz5IExlov6-WoQ");'></div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+<div class="mx-auto max-w-4xl">
+<div class="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
+<h1 class="text-4xl font-bold tracking-tight text-gray-900 dark:text-white">Your Cards</h1>
+<button class="flex items-center justify-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-white shadow-sm transition-transform hover:scale-105 active:scale-95">
+<span class="material-symbols-outlined"> add_circle </span>
+<span>Add New Card</span>
+</button>
+</div>
+<div class="space-y-6">
+<div class="group flex flex-col overflow-hidden rounded-xl border border-gray-200/80 bg-white shadow-sm transition-all duration-300 hover:border-primary/50 hover:shadow-lg dark:border-gray-700/60 dark:bg-background-dark/50 dark:hover:border-primary/50">
+<div class="flex flex-col items-center gap-6 p-6 sm:flex-row">
+<div class="flex-1">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Debit Card</p>
+<p class="mt-1 text-2xl font-bold text-gray-900 dark:text-white">IKIMINA Debit</p>
+<p class="mt-2 text-sm font-mono tracking-wider text-gray-500 dark:text-gray-400">•••• 4567 • Exp 02/25</p>
+</div>
+<div class="w-full max-w-xs flex-shrink-0 sm:w-56">
+<div class="aspect-[1.586/1] w-full transform-gpu rounded-lg bg-cover bg-center shadow-md transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBLw96WzWApTdr_F35e9AksFa-ltaylvOL_B6N-Gw1MElneDn1LgiAWubZmA25wYenS19Oy80ZuBt8J55X8ChjWi_ARLK5Sod_T9BqVqTSrDO5_y4NQgQv6r5zuR76uDW9yeFS_iP2hOdhsV-dxnXULQfLv_-z-CBVra0gunKlJEzUNyTboIdRV0j_FcaQI8a4Cee5Rj0aV1G-W3FcNMsNDj_2Xp5ZMIYPB57eDUOurYB7p67Znlpvzkyl5DfCqwsHQ-JUVnBj-yC0");'></div>
+</div>
+</div>
+<div class="border-t border-gray-200/80 bg-background-light/50 p-4 dark:border-gray-700/60 dark:bg-background-dark/30">
+<div class="flex items-center justify-end gap-4">
+<button class="text-sm font-semibold text-primary hover:underline">Manage</button>
+<button class="text-sm font-semibold text-primary hover:underline">View Details</button>
+</div>
+</div>
+</div>
+<div class="group flex flex-col overflow-hidden rounded-xl border border-gray-200/80 bg-white shadow-sm transition-all duration-300 hover:border-primary/50 hover:shadow-lg dark:border-gray-700/60 dark:bg-background-dark/50 dark:hover:border-primary/50">
+<div class="flex flex-col items-center gap-6 p-6 sm:flex-row">
+<div class="flex-1">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Credit Card</p>
+<p class="mt-1 text-2xl font-bold text-gray-900 dark:text-white">IKIMINA Credit</p>
+<p class="mt-2 text-sm font-mono tracking-wider text-gray-500 dark:text-gray-400">•••• 8901 • Exp 05/24</p>
+</div>
+<div class="w-full max-w-xs flex-shrink-0 sm:w-56">
+<div class="aspect-[1.586/1] w-full transform-gpu rounded-lg bg-cover bg-center shadow-md transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDNVjW4eDNWd6auwQ73w46X7AmAcXfFANWAox7Vx1fvicS9pe8PAHcHi7FEOnomE1TQ0zNfXib27gJjNuvkHrfcs_3uWpUCJflT6FYL-tQOVK27IZltZFeCktEdROqEMVp5U9wt111uss_BkaN4W41PDY-g1D6Ae5Rl1k7UNHmkZd9XiJmAcF_93G4MgDXeOlL7AdILkVBBFfmxvA8pqk54HOtcLjwarJATseqlvLjgbaIs_7pGG5-WSAiz5U_25yexJrwn109AWwg");'></div>
+</div>
+</div>
+<div class="border-t border-gray-200/80 bg-background-light/50 p-4 dark:border-gray-700/60 dark:bg-background-dark/30">
+<div class="flex items-center justify-end gap-4">
+<button class="text-sm font-semibold text-primary hover:underline">Manage</button>
+<button class="text-sm font-semibold text-primary hover:underline">View Details</button>
+</div>
+</div>
+</div>
+<div class="group flex flex-col overflow-hidden rounded-xl border border-gray-200/80 bg-white shadow-sm transition-all duration-300 hover:border-primary/50 hover:shadow-lg dark:border-gray-700/60 dark:bg-background-dark/50 dark:hover:border-primary/50">
+<div class="flex flex-col items-center gap-6 p-6 sm:flex-row">
+<div class="flex-1">
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">Virtual Card</p>
+<p class="mt-1 text-2xl font-bold text-gray-900 dark:text-white">IKIMINA Virtual</p>
+<p class="mt-2 text-sm font-mono tracking-wider text-gray-500 dark:text-gray-400">•••• 2345 • Exp 11/23</p>
+</div>
+<div class="w-full max-w-xs flex-shrink-0 sm:w-56">
+<div class="aspect-[1.586/1] w-full transform-gpu rounded-lg bg-cover bg-center shadow-md transition-transform duration-300 group-hover:scale-105" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBBDQZsIS3JdUR3gJqJym58_0_MhaUKI1TMRs8m6FV_AdNQgoLvAVYdlb3pf8GOMv68Kq1O1D2j7iQyE9Amkpx7gDm-MMozcb0ESIfUyHJsXM5bTHUqK4U8zLFBd7eJyHR9BzlHVzDuzPsdEYWSfI848CbhVw2lkX_pypPWLbek6TbA09vsIYE3zG62_izTdCLiSyVzoOsMoeX4PqAXMQ_e_xGRhfcjzOltfIQMn4lbprgElxI1HVMkGmgDpZNzDlE7BTy22k5cL58");'></div>
+</div>
+</div>
+<div class="border-t border-gray-200/80 bg-background-light/50 p-4 dark:border-gray-700/60 dark:bg-background-dark/30">
+<div class="flex items-center justify-end gap-4">
+<button class="text-sm font-semibold text-primary hover:underline">Manage</button>
+<button class="text-sm font-semibold text-primary hover:underline">View Details</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

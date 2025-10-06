@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IKIMINA eBanking - Secure Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1193d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+            "foreground-light": "#111827",
+            "foreground-dark": "#f9fafb",
+            "muted-light": "#6b7280",
+            "muted-dark": "#9ca3af",
+            "border-light": "#e5e7eb",
+            "border-dark": "#374151"
+          },
+          fontFamily: {
+            "display": ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "0.75rem",
+            "xl": "1rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-foreground-light dark:text-foreground-dark">
+<div class="flex flex-col min-h-screen">
+<header class="flex items-center justify-between px-6 sm:px-10 py-4 border-b border-border-light dark:border-border-dark">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold tracking-tight">IKIMINA</h1>
+</div>
+<button class="px-4 py-2 text-sm font-semibold text-primary border border-primary rounded-full hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+        Help
+      </button>
+</header>
+<main class="flex-grow flex items-center justify-center p-4">
+<div class="w-full max-w-md mx-auto">
+<div class="text-center mb-8">
+<h2 class="text-3xl font-bold tracking-tight text-foreground-light dark:text-foreground-dark">Welcome Back</h2>
+<p class="mt-2 text-muted-light dark:text-muted-dark">Securely sign in to your eBanking account.</p>
+</div>
+<form class="space-y-6">
+<div>
+<label class="sr-only" for="email">Email or Phone</label>
+<input class="w-full px-4 py-3 bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark rounded-lg placeholder-muted-light dark:placeholder-muted-dark focus:ring-2 focus:ring-primary focus:border-transparent transition-colors" id="email" name="email" placeholder="Email or Phone Number" type="text"/>
+</div>
+<button class="w-full flex items-center justify-center gap-2 px-4 py-3 bg-primary text-white font-semibold rounded-lg hover:opacity-90 transition-opacity" type="submit">
+<span>Continue</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</form>
+<div class="relative my-6">
+<div aria-hidden="true" class="absolute inset-0 flex items-center">
+<div class="w-full border-t border-border-light dark:border-border-dark"></div>
+</div>
+<div class="relative flex justify-center">
+<span class="px-2 bg-background-light dark:bg-background-dark text-sm text-muted-light dark:text-muted-dark">Or continue with</span>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<button class="w-full flex items-center justify-center gap-3 px-4 py-3 bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark font-semibold rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">face</span>
+<span>Face ID</span>
+</button>
+<button class="w-full flex items-center justify-center gap-3 px-4 py-3 bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark font-semibold rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">fingerprint</span>
+<span>Fingerprint</span>
+</button>
+</div>
+<div class="mt-8">
+<p class="text-center text-sm font-medium text-muted-light dark:text-muted-dark mb-4">Other sign in options</p>
+<div class="space-y-2">
+<a class="flex items-center justify-between p-4 bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark rounded-lg hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors" href="#">
+<span class="font-medium">2-Factor Authentication</span>
+<span class="material-symbols-outlined text-muted-light dark:text-muted-dark">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-4 bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark rounded-lg hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors" href="#">
+<span class="font-medium">OTP Verification</span>
+<span class="material-symbols-outlined text-muted-light dark:text-muted-dark">chevron_right</span>
+</a>
+<a class="flex items-center justify-between p-4 bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark rounded-lg hover:bg-primary/5 dark:hover:bg-primary/10 transition-colors" href="#">
+<span class="font-medium">Passwordless Login</span>
+<span class="material-symbols-outlined text-muted-light dark:text-muted-dark">chevron_right</span>
+</a>
+</div>
+</div>
+<div class="mt-8 text-center">
+<p class="text-sm text-muted-light dark:text-muted-dark">
+                Don't have an account? 
+                <a class="font-semibold text-primary hover:underline" href="#">Sign up</a>
+</p>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IKIMINA eBanking - Send Money</title>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              "display": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col min-h-screen">
+<header class="bg-background-light dark:bg-background-dark border-b border-primary/20 dark:border-primary/30 sticky top-0 z-10">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">IKIMINA eBanking</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-primary/10 dark:bg-primary/20 text-primary hover:bg-primary/20 dark:hover:bg-primary/30 transition-colors">
+<span class="material-symbols-outlined">help</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA_UmYrCzzphYSXudtLWmw5dbxDCnBShNK9djPZZJfS3KItvDCThjla6rZIwkd_MX4fWQh0YJry61OXHgQSgDqphKMOexEf34LrLcfuuxRoDYjp7xYZYv1H5sV8bf0idS-dgXD7NByBnIojn8B5d9sEySGQB_M-n-Q2DwwUe4uub8CpjGtUEMkpOFDMBaLdq--Qau39sWnNpGLKZCWeM4T48mSaMnEAc3qXTdPC1i0V9-yg5S9JNT4XvFVrhg6ZISz7eNMcpykCdj4");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="max-w-xl mx-auto">
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-6">Send Money</h2>
+<div class="relative mb-6">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500">search</span>
+<input class="form-input w-full pl-12 pr-4 py-3 rounded-lg border-none bg-primary/10 dark:bg-primary/20 placeholder-gray-500 dark:placeholder-gray-400 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary" placeholder="Search contacts by name or number" type="text"/>
+</div>
+<div class="space-y-6">
+<div>
+<h3 class="text-lg font-semibold text-gray-800 dark:text-gray-300 mb-3 px-2">Suggested</h3>
+<div class="space-y-2">
+<a class="flex items-center gap-4 p-3 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors cursor-pointer" href="#">
+<img alt="Aisha Uwase" class="h-12 w-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeHtUcEyA7VqSDZWF9g2JJuM991cQLs912l_gw0RHzoOUv2PBTW3M_Y5gpIsPSYwemV5hTkFQn2f_17P4utSCVLoD4MkmWKhrPiagx1QkS6HBsaLtcnQ4LskbrCvpCQnx06ik7VR4BBKTMZW1NXYi85cKr7_uCSRDNu9G81u5DrW5dF3u_TkJaP7MuFQWqcOjLzWWi27sfWBCkhEbmQd5NPLnbFQx5mmt0aWE1xTLSqimKDXtDPPqNPcreLLlpB2Wg0bl4Hj50wGQ"/>
+<div class="flex-1">
+<p class="font-medium text-gray-900 dark:text-white">Aisha Uwase</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">+250 788 123 456</p>
+</div>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 p-3 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors cursor-pointer" href="#">
+<img alt="Jean-Pierre Ndayisaba" class="h-12 w-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJf-8hjQCHIp9OpPIAgCKoqru_obKwIDxW65AWFKMUS1yEPdFKMOmk4sUtumHRjotJqR648EQgBGc54FFY_bdRD1-D3p3qtXiLktA4F6xrlSTLoFdb0YlfHgfiiuhVl3yOYHofZ-9BFxiAbPbuuseF-iyAW8z0AVXRiIro1o9bKutDK8E8wblLG4h4T_KUQoAY1IklSlpLOR0MOHDqv4GOav4ldZkIR44YWhVumWS7C55eQTN99kA2elzi8Ct5G8ZU75-nEROOsJY"/>
+<div class="flex-1">
+<p class="font-medium text-gray-900 dark:text-white">Jean-Pierre Ndayisaba</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">+250 788 987 654</p>
+</div>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 p-3 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors cursor-pointer" href="#">
+<img alt="Fatima Mukamurenzi" class="h-12 w-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUhh73CswVtK3-a374LgJzLaZZ2ZoEikvfXSzuLZ4mEncxDoeeHcGUpS2pvS812xztL3W3t23Auzio8XXQ8IO-zOdYDIr2htjh8IAJugKMLY7UAU46j4IyHG2_nqD65fZfMyi2XEOCKJpzEg42M_h0F6-kNVIOtd0_XUiAUowQWs9OVys8ZDflieu4Wwnr0sMXcU4d_EDdoFJNkqZIbgwXy8t6magzeGWnyAVowAzfzH2jbDBE_8kuiKJCrByzWS7TP_IGq5cZmUo"/>
+<div class="flex-1">
+<p class="font-medium text-gray-900 dark:text-white">Fatima Mukamurenzi</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">+250 788 555 121</p>
+</div>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</a>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-semibold text-gray-800 dark:text-gray-300 mb-3 px-2 pt-4 border-t border-primary/20 dark:border-primary/30">All Contacts</h3>
+<div class="space-y-2">
+<a class="flex items-center gap-4 p-3 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors cursor-pointer" href="#">
+<img alt="Emmanuel Habimana" class="h-12 w-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwxeVg6cAhZOzd7kHDMGjyeE474016bRNATrtCCxrzBNCGtorxO5WAXprD1w8BVsGsNnDFi2_ytGDgLDaLLxcew0UR3c85Xw2duQndI6KJFdcbevvKXwqwnuSvKO8RQSd9ZkDCxbpMuZgzlKtwAvyPhNm1lKygODhASNDidbvLhqdnz32v4LgBa5QJkT-eeQvRQNBcQyFqPtddfhAKFqmi29Ce850OazI_rRW3LgvyuACKiz87SLhy_3VZ84ezlreg38idLA-QXSw"/>
+<div class="flex-1">
+<p class="font-medium text-gray-900 dark:text-white">Emmanuel Habimana</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">+250 788 111 222</p>
+</div>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 p-3 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors cursor-pointer" href="#">
+<img alt="Marie-Claire Uwamahoro" class="h-12 w-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbxUtTtSX2QYwXgl0WIJ7fX1X9BpP16lxICp5B2bwiP3x5O3Gdo-d282cyjwTow0eABlPeErfUduYNPIll8jbpKx74ldL5aMkNUvNgUMHjq_i7m6-4ijdtbWrxULsrz4rEW7iWWzmzoWCGzaPWSHX5JwlMVLq01BX7bof-Gu1rEEe3u0LlB_zzwcfm_pB9r4n_YHEDPFmnGu5D5hbk-QR_nYiMLtul_enmKdqb1p5dJK1tO557x0foO8JbYIU7OKgcRUzN-nLEB2U"/>
+<div class="flex-1">
+<p class="font-medium text-gray-900 dark:text-white">Marie-Claire Uwamahoro</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">+250 788 333 444</p>
+</div>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</a>
+<a class="flex items-center gap-4 p-3 rounded-lg hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors cursor-pointer" href="#">
+<img alt="Patrick Niyonzima" class="h-12 w-12 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8W-MpCKj0i1ireRvw0DKGIGT7eyDF2EuMiDHACtaJX6WS6KW9z5AHDKvu8WyanH0QzmURKi1pIqkqEIm1-4JFfEbYg-0FaMP72LsMf1RyWIlZodk6MMmKCA_UCOzeKQzzIg1NVpbRoM5yk6elNq3lKvEupiqJDt_QqSRTkpmBQZEc26EMFaTw3F7IXxkoKN8MS51fwDb-Z3xYCcUuJk3jYxNF6kTMfQ55dELNuNys98nWYdVV0P9coJf4eI8pQPkeubC1huEl3D0"/>
+<div class="flex-1">
+<p class="font-medium text-gray-900 dark:text-white">Patrick Niyonzima</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">+250 788 666 777</p>
+</div>
+<span class="material-symbols-outlined text-gray-400 dark:text-gray-500">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

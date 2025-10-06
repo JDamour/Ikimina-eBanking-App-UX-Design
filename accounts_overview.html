@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IKIMINA eBanking</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex h-full min-h-screen w-full flex-col">
+<header class="sticky top-0 z-10 flex items-center justify-between whitespace-nowrap border-b border-gray-200/80 bg-background-light/80 px-10 py-3 backdrop-blur-sm dark:border-gray-700/80 dark:bg-background-dark/80">
+<div class="flex items-center gap-4">
+<div class="h-8 w-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold tracking-tight text-gray-900 dark:text-white">IKIMINA</h2>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Home</a>
+<a class="text-sm font-medium text-primary" href="#">Accounts</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Payments</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Cards</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Loans</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Investments</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-gray-200/50 text-gray-600 hover:bg-gray-200 dark:bg-gray-700/50 dark:text-gray-300 dark:hover:bg-gray-700">
+<span class="material-symbols-outlined"> notifications </span>
+</button>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDn7WXY6QKIpmzbQz2mJ8Zn8CFp4fMMZr7JMj6eJhg7gvgeBSGDIUeSc3HKrIxUP4uwkQ-28NbZIK3-PkfE4hDgXwBmv-yU1Y5PeZTzuo8wrWPr0cl75YmOP2FAtP-bzyah4rZ21-ZlT_VqY1O21tuOjiN9Kyc5aqy9iY71vB-Xd9TbSPINA6BcHzGgLdKnTpDDKvYdWx2-iSA6oNSg0SZOQyPDQed6JbqPOmEAM3tGX7dWDtBDJ-Lkd3B2QMlOpRaYiQRAP9NFrBI");'></div>
+</div>
+</header>
+<main class="flex-grow justify-center px-4 py-8 sm:px-6 lg:px-40">
+<div class="mx-auto max-w-5xl">
+<div class="mb-8 flex flex-wrap items-baseline justify-between gap-4">
+<h1 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Overview</h1>
+</div>
+<div class="grid grid-cols-1 gap-8 lg:grid-cols-3">
+<div class="space-y-8 lg:col-span-2">
+<section>
+<h2 class="mb-4 text-xl font-bold text-gray-900 dark:text-white">Accounts</h2>
+<div class="space-y-2 rounded-lg bg-white p-2 shadow-sm dark:bg-gray-800/50">
+<div class="flex cursor-pointer items-center gap-4 rounded p-4 hover:bg-gray-100 dark:hover:bg-gray-800">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined"> account_balance_wallet </span>
+</div>
+<div class="flex-grow">
+<p class="font-medium text-gray-900 dark:text-white">RWF 1,234,567</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Checking • • • 1234</p>
+</div>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded p-4 hover:bg-gray-100 dark:hover:bg-gray-800">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined"> savings </span>
+</div>
+<div class="flex-grow">
+<p class="font-medium text-gray-900 dark:text-white">RWF 5,678,901</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Savings • • • 5678</p>
+</div>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded p-4 hover:bg-gray-100 dark:hover:bg-gray-800">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined"> credit_score </span>
+</div>
+<div class="flex-grow">
+<p class="font-medium text-gray-900 dark:text-white">RWF 2,345,678</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Loan • • • 9012</p>
+</div>
+</div>
+</div>
+</section>
+<section>
+<h2 class="mb-4 text-xl font-bold text-gray-900 dark:text-white">Crypto Wallets</h2>
+<div class="space-y-2 rounded-lg bg-white p-2 shadow-sm dark:bg-gray-800/50">
+<div class="flex cursor-pointer items-center gap-4 rounded p-4 hover:bg-gray-100 dark:hover:bg-gray-800">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined"> currency_bitcoin </span>
+</div>
+<div class="flex-grow">
+<p class="font-medium text-gray-900 dark:text-white">RWF 3,456,789</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Bitcoin Wallet</p>
+</div>
+</div>
+<div class="flex cursor-pointer items-center gap-4 rounded p-4 hover:bg-gray-100 dark:hover:bg-gray-800">
+<div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined"> currency_exchange </span>
+</div>
+<div class="flex-grow">
+<p class="font-medium text-gray-900 dark:text-white">RWF 4,567,890</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Ethereum Wallet</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+<aside class="lg:col-span-1">
+<section>
+<h2 class="mb-4 text-xl font-bold text-gray-900 dark:text-white">Recent Activity</h2>
+<div class="space-y-4 rounded-lg bg-white p-4 shadow-sm dark:bg-gray-800/50">
+<div class="flex items-start gap-4">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-red-100 text-red-600 dark:bg-red-900/50 dark:text-red-400">
+<span class="material-symbols-outlined"> arrow_upward </span>
+</div>
+<div class="flex-grow">
+<p class="font-medium text-gray-900 dark:text-white">RWF 15,000</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Payment to Gasabo Supermarket</p>
+</div>
+<p class="shrink-0 text-sm text-gray-500 dark:text-gray-400">2h ago</p>
+</div>
+<div class="flex items-start gap-4">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-green-100 text-green-600 dark:bg-green-900/50 dark:text-green-400">
+<span class="material-symbols-outlined"> arrow_downward </span>
+</div>
+<div class="flex-grow">
+<p class="font-medium text-gray-900 dark:text-white">RWF 1,500,000</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Deposit from employer</p>
+</div>
+<p class="shrink-0 text-sm text-gray-500 dark:text-gray-400">1d ago</p>
+</div>
+<div class="flex items-start gap-4">
+<div class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-red-100 text-red-600 dark:bg-red-900/50 dark:text-red-400">
+<span class="material-symbols-outlined"> arrow_upward </span>
+</div>
+<div class="flex-grow">
+<p class="font-medium text-gray-900 dark:text-white">RWF 50,000</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Loan payment</p>
+</div>
+<p class="shrink-0 text-sm text-gray-500 dark:text-gray-400">2d ago</p>
+</div>
+</div>
+</section>
+</aside>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IKIMINA eBanking - Device Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen flex-col">
+<header class="sticky top-0 z-10 border-b border-gray-200/50 dark:border-gray-700/50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8 py-3">
+<div class="flex items-center gap-4">
+<div class="text-primary size-8">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold text-gray-900 dark:text-white">IKIMINA eBanking</h2>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center rounded-full size-10 bg-gray-200/50 dark:bg-gray-700/50 text-gray-600 dark:text-gray-300 hover:bg-gray-300/60 dark:hover:bg-gray-600/60 transition-colors">
+<span class="material-symbols-outlined"> help </span>
+</button>
+<div class="size-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDHZXz3sFWMEK00P-4XPAy3b6XMHDJQu8OcJlM1b1MIcEzbgI0klTSC-RQuJ8DLqqz9bskmAuJ_nT8ivvldTYakkEasevhMYuLpdf73toIPfKn3bP7TNbApLPokrE3vWhwCxQ7QQO2AVAK7g1mMQ9XF1ffTwUsOS6OQY47sNpcYeBAdVjmn8bnNlJFjG8l63_d-IHd958HFeuqoemy8fgrBcuyDN0LFn66G5eoB2aIrVGQ_s1GdZZS86C8zGGnKe2mu4Ym91HoC6pk");'></div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+<div class="mb-8">
+<h1 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Device Management</h1>
+<p class="mt-2 text-base text-gray-500 dark:text-gray-400">Manage your logged-in devices for enhanced security.</p>
+</div>
+<div class="space-y-10">
+<div>
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white pb-4 border-b border-gray-200 dark:border-gray-700">Current Session</h3>
+<ul class="divide-y divide-gray-200 dark:divide-gray-700">
+<li class="flex items-center justify-between py-4">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg size-12 bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl"> laptop_chromebook </span>
+</div>
+<div>
+<p class="font-medium text-gray-900 dark:text-white">MacBook Pro</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Last Active: now</p>
+</div>
+</div>
+<div class="flex items-center gap-2 text-green-500 dark:text-green-400">
+<span class="material-symbols-outlined text-xl"> check_circle </span>
+<span class="text-sm font-medium">Active</span>
+</div>
+</li>
+</ul>
+</div>
+<div>
+<h3 class="text-lg font-semibold text-gray-900 dark:text-white pb-4 border-b border-gray-200 dark:border-gray-700">Other Logged-in Devices</h3>
+<ul class="divide-y divide-gray-200 dark:divide-gray-700">
+<li class="flex items-center justify-between py-4">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg size-12 bg-gray-200 dark:bg-gray-700 text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined text-3xl"> phone_iphone </span>
+</div>
+<div>
+<p class="font-medium text-gray-900 dark:text-white">iPhone 13 Pro</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Last Active: 2 hours ago</p>
+</div>
+</div>
+<button class="rounded-lg px-4 py-2 text-sm font-medium text-primary bg-primary/10 hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30 transition-colors">Revoke</button>
+</li>
+<li class="flex items-center justify-between py-4">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg size-12 bg-gray-200 dark:bg-gray-700 text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined text-3xl"> tablet_mac </span>
+</div>
+<div>
+<p class="font-medium text-gray-900 dark:text-white">iPad Air</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Last Active: 2 weeks ago</p>
+</div>
+</div>
+<button class="rounded-lg px-4 py-2 text-sm font-medium text-primary bg-primary/10 hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30 transition-colors">Revoke</button>
+</li>
+<li class="flex items-center justify-between py-4">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg size-12 bg-gray-200 dark:bg-gray-700 text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined text-3xl"> smartphone </span>
+</div>
+<div>
+<p class="font-medium text-gray-900 dark:text-white">Samsung Galaxy S21</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Last Active: 1 month ago</p>
+</div>
+</div>
+<button class="rounded-lg px-4 py-2 text-sm font-medium text-primary bg-primary/10 hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30 transition-colors">Revoke</button>
+</li>
+<li class="flex items-center justify-between py-4">
+<div class="flex items-center gap-4">
+<div class="flex items-center justify-center rounded-lg size-12 bg-gray-200 dark:bg-gray-700 text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined text-3xl"> desktop_windows </span>
+</div>
+<div>
+<p class="font-medium text-gray-900 dark:text-white">Windows PC</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Last Active: 3 months ago</p>
+</div>
+</div>
+<button class="rounded-lg px-4 py-2 text-sm font-medium text-primary bg-primary/10 hover:bg-primary/20 dark:bg-primary/20 dark:hover:bg-primary/30 transition-colors">Revoke</button>
+</li>
+</ul>
+</div>
+<div class="mt-8 rounded-lg bg-primary/10 dark:bg-primary/20 p-6">
+<h4 class="text-md font-bold text-primary">Security Recommendation</h4>
+<p class="mt-2 text-sm text-gray-700 dark:text-gray-300">For your security, we recommend revoking access to any devices you don't recognize or no longer use. You can always log in again when needed.</p>
+<button class="mt-4 w-full sm:w-auto rounded-lg bg-primary px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors">
+                Revoke All Other Devices
+              </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

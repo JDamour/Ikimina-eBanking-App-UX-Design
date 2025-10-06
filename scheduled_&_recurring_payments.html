@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IKIMINA eBanking - Scheduled Payments</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1193d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                        "foreground-light": "#111827",
+                        "foreground-dark": "#f9fafb",
+                        "subtle-light": "#6b7280",
+                        "subtle-dark": "#9ca3af",
+                        "border-light": "#e5e7eb",
+                        "border-dark": "#374151"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-foreground-light dark:text-foreground-dark">
+<div class="flex flex-col min-h-screen">
+<header class="bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-10 border-b border-border-light dark:border-border-dark">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center space-x-4">
+<div class="flex-shrink-0 text-primary">
+<svg class="h-8 w-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5-10-5-10 5z"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold text-foreground-light dark:text-foreground-dark">IKIMINA</h1>
+</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-sm font-medium text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Accounts</a>
+<a class="text-sm font-bold text-primary dark:text-primary" href="#">Payments</a>
+<a class="text-sm font-medium text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Loans</a>
+<a class="text-sm font-medium text-subtle-light dark:text-subtle-dark hover:text-primary dark:hover:text-primary transition-colors" href="#">Cards</a>
+</nav>
+<div class="flex items-center space-x-4">
+<button class="relative rounded-full p-2 text-subtle-light dark:text-subtle-dark hover:bg-primary/10 dark:hover:bg-primary/20 hover:text-primary dark:hover:text-primary transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBquBSSRjZCRR3COS9pWFShUDp8UwVkmDZuQvN4vl_jo1fKT011KSzuVxmRLo3Uf7R-sfMzPIhUd0AXQs0mSg0g9YuhgoTSVRNMVH7z0b1onVPsT6MBKmZMAkT9iaXAYntnbKPW4G5B8tEF6ynjSSm0X5HGAZbNABtrESUIERjZcXOT2kKjvpJxkVcyMYFdFdSTUBeGyPAQcvh8hbxMU_JYsbtVLpo6x01Ilo07fwVuWsJKvkW1VuCHxeR1TwDGqZs4Ntzu9DmpLyk");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8">
+<div class="max-w-5xl mx-auto">
+<div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+<h2 class="text-3xl font-bold tracking-tight text-foreground-light dark:text-foreground-dark">Scheduled Payments</h2>
+<button class="flex items-center justify-center gap-2 px-4 py-2 text-sm font-semibold text-white bg-primary rounded-lg shadow-sm hover:bg-primary/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary transition-colors">
+<span class="material-symbols-outlined text-base">add</span>
+<span>New Payment</span>
+</button>
+</div>
+<div class="space-y-12">
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-xl border border-border-light dark:border-border-dark">
+<h3 class="text-lg font-semibold text-foreground-light dark:text-foreground-dark mb-4">Upcoming Payments</h3>
+<div class="overflow-x-auto">
+<table class="min-w-full divide-y divide-border-light dark:divide-border-dark">
+<thead class="bg-background-light/50 dark:bg-background-dark/50">
+<tr>
+<th class="py-3.5 pl-4 pr-3 text-left text-sm font-semibold text-foreground-light dark:text-foreground-dark sm:pl-6" scope="col">Recipient</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-foreground-light dark:text-foreground-dark" scope="col">Amount</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-foreground-light dark:text-foreground-dark" scope="col">Frequency</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-foreground-light dark:text-foreground-dark" scope="col">Next Payment</th>
+<th class="relative py-3.5 pl-3 pr-4 sm:pr-6" scope="col"><span class="sr-only">Edit</span></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border-light dark:divide-border-dark bg-background-light dark:bg-background-dark">
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-foreground-light dark:text-foreground-dark sm:pl-6">Gasabo Water</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">RWF 5,000</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">Monthly</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">July 15, 2024</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6"><a class="text-primary hover:text-primary/80" href="#">Edit</a></td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-foreground-light dark:text-foreground-dark sm:pl-6">Kigali Electricity</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">RWF 10,000</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">Monthly</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">July 20, 2024</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6"><a class="text-primary hover:text-primary/80" href="#">Edit</a></td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-foreground-light dark:text-foreground-dark sm:pl-6">Aline Uwase</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">RWF 20,000</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">Weekly</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">July 22, 2024</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6"><a class="text-primary hover:text-primary/80" href="#">Edit</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-6 rounded-xl border border-border-light dark:border-border-dark">
+<h3 class="text-lg font-semibold text-foreground-light dark:text-foreground-dark mb-4">Payment History</h3>
+<div class="overflow-x-auto">
+<table class="min-w-full divide-y divide-border-light dark:divide-border-dark">
+<thead class="bg-background-light/50 dark:bg-background-dark/50">
+<tr>
+<th class="py-3.5 pl-4 pr-3 text-left text-sm font-semibold text-foreground-light dark:text-foreground-dark sm:pl-6" scope="col">Recipient</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-foreground-light dark:text-foreground-dark" scope="col">Amount</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-foreground-light dark:text-foreground-dark" scope="col">Status</th>
+<th class="px-3 py-3.5 text-left text-sm font-semibold text-foreground-light dark:text-foreground-dark" scope="col">Date</th>
+<th class="relative py-3.5 pl-3 pr-4 sm:pr-6" scope="col"><span class="sr-only">View</span></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border-light dark:divide-border-dark bg-background-light dark:bg-background-dark">
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-foreground-light dark:text-foreground-dark sm:pl-6">Gasabo Water</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">RWF 5,000</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-green-100 dark:bg-green-900/50 px-2 py-1 text-xs font-medium text-green-700 dark:text-green-400">Paid</span>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">June 15, 2024</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6"><a class="text-primary hover:text-primary/80" href="#">Details</a></td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-foreground-light dark:text-foreground-dark sm:pl-6">Kigali Electricity</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">RWF 10,000</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-green-100 dark:bg-green-900/50 px-2 py-1 text-xs font-medium text-green-700 dark:text-green-400">Paid</span>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">June 20, 2024</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6"><a class="text-primary hover:text-primary/80" href="#">Details</a></td>
+</tr>
+<tr>
+<td class="whitespace-nowrap py-4 pl-4 pr-3 text-sm font-medium text-foreground-light dark:text-foreground-dark sm:pl-6">Aline Uwase</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">RWF 20,000</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm">
+<span class="inline-flex items-center rounded-full bg-yellow-100 dark:bg-yellow-900/50 px-2 py-1 text-xs font-medium text-yellow-800 dark:text-yellow-400">Pending</span>
+</td>
+<td class="whitespace-nowrap px-3 py-4 text-sm text-subtle-light dark:text-subtle-dark">June 22, 2024</td>
+<td class="relative whitespace-nowrap py-4 pl-3 pr-4 text-right text-sm font-medium sm:pr-6"><a class="text-primary hover:text-primary/80" href="#">Details</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</main>
+<footer class="bg-background-light dark:bg-background-dark border-t border-border-light dark:border-border-dark mt-12">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center text-sm text-subtle-light dark:text-subtle-dark">
+<p>© 2024 IKIMINA eBanking. All rights reserved.</p>
+</div>
+</footer>
+</div>
+
+</body></html>

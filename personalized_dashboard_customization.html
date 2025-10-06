@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>IKIMINA eBanking - Customize Dashboard</title>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .grab-cursor {
+        cursor: grab;
+      }
+      .grab-cursor:active {
+        cursor: grabbing;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex min-h-screen flex-col">
+<header class="sticky top-0 z-10 border-b border-gray-200/50 dark:border-gray-700/50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm">
+<div class="container mx-auto flex items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+<div class="flex items-center gap-4">
+<div class="size-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">IKIMINA eBanking</h1>
+</div>
+<nav class="hidden items-center gap-6 lg:flex">
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Accounts</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Payments</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Cards</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Loans</a>
+<a class="text-sm font-medium text-gray-600 hover:text-primary dark:text-gray-300 dark:hover:text-primary" href="#">Investments</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="rounded-full p-2 text-gray-600 hover:bg-gray-200/50 dark:text-gray-300 dark:hover:bg-gray-700/50">
+<span class="material-symbols-outlined"> notifications </span>
+</button>
+<div class="size-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB9gWtNmlYeJHJqAbuYbsll5Q9nE_Bg5gTauB7roGLpQL2fYrlfhP4CcryaBXnbS6Vh0q50eSa-RBWTJ-F4dYzQSNH2-Liefc61o2sPE78fi5V5Xg4bXmgspPSFQZWRpFl4sJFGWqRXIiFL3-MFqwdWKZzn_eLZkxPJzFsmJnIoO6UyWWSpnKZM0RoGJKO9pX0vGHsn80OMNnb2CsWjz9R97LL4uAUuPk8QK1R4Q6iwiYF1F2AYfnsS3RdclAcq3lNEOoVCiSYRt2g");'></div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="container mx-auto px-4 py-8 sm:px-6 lg:px-8">
+<div class="mx-auto max-w-4xl">
+<div class="mb-8">
+<h2 class="text-3xl font-bold text-gray-900 dark:text-white">Customize Dashboard</h2>
+<p class="mt-2 text-gray-600 dark:text-gray-400">Drag and drop widgets to personalize your dashboard layout.</p>
+</div>
+<div class="mb-12">
+<h3 class="mb-4 text-lg font-bold text-gray-900 dark:text-white">Available Widgets</h3>
+<div class="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4">
+<div class="grab-cursor flex cursor-grab items-center gap-3 rounded-lg border border-gray-200 bg-white p-4 transition-shadow hover:shadow-md dark:border-gray-700 dark:bg-gray-800 dark:hover:shadow-primary/20">
+<span class="material-symbols-outlined text-primary"> account_balance_wallet </span>
+<h4 class="text-sm font-medium text-gray-800 dark:text-gray-200">Account Summary</h4>
+</div>
+<div class="grab-cursor flex cursor-grab items-center gap-3 rounded-lg border border-gray-200 bg-white p-4 transition-shadow hover:shadow-md dark:border-gray-700 dark:bg-gray-800 dark:hover:shadow-primary/20">
+<span class="material-symbols-outlined text-primary"> receipt_long </span>
+<h4 class="text-sm font-medium text-gray-800 dark:text-gray-200">Recent Transactions</h4>
+</div>
+<div class="grab-cursor flex cursor-grab items-center gap-3 rounded-lg border border-gray-200 bg-white p-4 transition-shadow hover:shadow-md dark:border-gray-700 dark:bg-gray-800 dark:hover:shadow-primary/20">
+<span class="material-symbols-outlined text-primary"> pie_chart </span>
+<h4 class="text-sm font-medium text-gray-800 dark:text-gray-200">Budget Overview</h4>
+</div>
+<div class="grab-cursor flex cursor-grab items-center gap-3 rounded-lg border border-gray-200 bg-white p-4 transition-shadow hover:shadow-md dark:border-gray-700 dark:bg-gray-800 dark:hover:shadow-primary/20">
+<span class="material-symbols-outlined text-primary"> event_upcoming </span>
+<h4 class="text-sm font-medium text-gray-800 dark:text-gray-200">Upcoming Bills</h4>
+</div>
+</div>
+</div>
+<div>
+<h3 class="mb-4 text-lg font-bold text-gray-900 dark:text-white">Current Layout</h3>
+<div class="rounded-lg border border-dashed border-gray-300 bg-white/20 p-4 dark:border-gray-600 dark:bg-gray-800/20">
+<div class="grid min-h-[400px] grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+<div class="grab-cursor group relative flex aspect-square flex-col justify-end overflow-hidden rounded-lg bg-cover bg-center p-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDqmLATwcrEKpOVYnFUAdB8JiC2AiAWqrJyTD2gngtYl8pyVkT2Kn8im7ngWX2rCNa8le1WVMvww14cPmyoZSACi2M1-4wvpM-5M2L4y47-grXJPIF-figaa7KEkdB2ovHiHLwRtVTQsPl6Qh3W_RL-4CmcOgylqK_JCKD3xXzdKrb4Y7UuFzDj3tN5CLUXMaY0Et9rY2ubRBJq4Rp8w1oal-uwKpwKfsvIxaEP-A9kjs7CJYANt0j7Rg90XmJXkqC_GpRZvWkB6VM");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<p class="relative z-10 font-bold text-white">Account Summary</p>
+</div>
+<div class="grab-cursor group relative flex aspect-square flex-col justify-end overflow-hidden rounded-lg bg-cover bg-center p-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZh0_RmwHMPChGaHu4VvSCaVQdh1lJ2gRlihc3K_58IhrVIyNs377UII2vaaS07yvs6R2lX1g0rDJBdRuvY5Pqj8-TP-dTd5dpmMakVRLmsU1vd-P5Wfj-ycG-70WmmcVUMQNSLNeyWPUpX0tfn7_72rYmzlxkXTfQ0y4DtY7Z4TVk-4pzigLVtAr8j9cixuZ7AzPkcvNARpoBFqI6N8pR7x2Jcyk_GsDfe2v0naDWriQTRtChqpgvGW4dV_orefPS5jMqrxrAHWA");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<p class="relative z-10 font-bold text-white">Recent Transactions</p>
+</div>
+<div class="grab-cursor group relative flex aspect-square flex-col justify-end overflow-hidden rounded-lg bg-cover bg-center p-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDLTmfalbR_PnZlzQX26fwgLKl3HNNRQ9-UiERORvqY472YQMSmY2HoFJSplAUdhUfbuZGaSGdz8-9t7iH0aBrocqBpoSmh8NRk7zV0x4fyJDyIqxYCxN9rKT9lnA1kFXmnuUjGBKLcf6F0AgghGbcWvhnPd4r5Ij-SSMHnF94K4yjDKm9TE5eMgCvp-z-4PK-vP7Rb_KbDFyd3ol1qtQcKXluVo_Hy-yE19J-2kmHZBcoLR_22KN0ZdXcRML7xpjETPuhhSjig_0Q");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<p class="relative z-10 font-bold text-white">Budget Overview</p>
+</div>
+<div class="grab-cursor group relative flex aspect-square flex-col justify-end overflow-hidden rounded-lg bg-cover bg-center p-4" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDR9_-ikOtjkwv66VrRplVV0uHjdo3e66iyxDCf6uorZO0F8buqcdVMYBr9vsqvy4DApzbGlLtnUOniQG7oglzfaBOwfwi5t0enYpNFX3IsCIf7E3aU6LM8Wur29RV0NpIg_PHgORnjJbCpRnUS5ONlpXwQp0Dno3Dq705ZMKLTrmXj6X_Ex5PAYclQLsZqOl0SBp8OCdQv237rr52XwJm4cFgq4v2aOKaWUWkpPEgEJmYGzvvfJwASvhoPidUdl2GTj-I7n7YQ8bU");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<p class="relative z-10 font-bold text-white">Upcoming Bills</p>
+</div>
+<div class="flex items-center justify-center rounded-lg border-2 border-dashed border-gray-300 dark:border-gray-600">
+<div class="text-center">
+<span class="material-symbols-outlined text-4xl text-gray-400 dark:text-gray-500"> add </span>
+<p class="mt-2 text-sm text-gray-500">Drag a widget here</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-8 flex justify-end gap-4">
+<button class="rounded-lg bg-gray-200 px-6 py-2 text-sm font-bold text-gray-800 hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-200 dark:hover:bg-gray-600">Reset</button>
+<button class="rounded-lg bg-primary px-6 py-2 text-sm font-bold text-white hover:bg-primary/90">Save Layout</button>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

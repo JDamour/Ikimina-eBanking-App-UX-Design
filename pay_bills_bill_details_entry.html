@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IKIMINA eBanking - Pay Bills</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1193d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Inter"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col min-h-screen">
+<header class="bg-background-light dark:bg-background-dark/80 backdrop-blur-sm sticky top-0 z-20">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<div class="flex items-center gap-4">
+<div class="text-primary size-7">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold text-gray-900 dark:text-white">IKIMINA</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Accounts</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Cards</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Loans</a>
+<a class="text-sm font-medium text-primary dark:text-primary" href="#">Payments</a>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors" href="#">Transfers</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="md:hidden text-gray-600 dark:text-gray-300">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path>
+</svg>
+</button>
+<div class="size-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB-RiUwd1EEzJ20AwqenjTw-Yqp3VLE_2LsxX0XDHamIryNqf-9BAGUonlD-XecOOmACkIgywx9NihNjCW2Ln6pWgrHU-G8fH-7E5ahhyPcfgn7SLFxxcqc4-x7n3JI2XjR7HVabOoe2uhv82qq19UbiZxwneY7tCQFbto-wBYoz_YXNBiBjF3tLSAyafbPrvwHxxem8rl4UxZ7rv2UteHCi9SC1peEyI35f_xy3JTJeoCtk4CND1ceZYjy1rEAAnMa7v1IKkBnS9k");'></div>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+<div class="max-w-2xl mx-auto">
+<div class="mb-8">
+<nav class="text-sm font-medium text-gray-500 dark:text-gray-400 flex items-center space-x-2">
+<a class="hover:text-primary dark:hover:text-primary transition-colors" href="#">Payments</a>
+<span>/</span>
+<span class="text-gray-700 dark:text-white">Pay Bills</span>
+</nav>
+<h2 class="mt-2 text-3xl font-bold tracking-tight text-gray-900 dark:text-white">Pay a Bill</h2>
+<p class="mt-2 text-base text-gray-600 dark:text-gray-300">Enter the bill details below to complete your payment.</p>
+</div>
+<div class="bg-white dark:bg-background-dark/50 rounded-xl shadow-sm p-6 md:p-8 space-y-6 border border-gray-200 dark:border-gray-700/50">
+<div class="grid grid-cols-1 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-2" for="biller">Biller</label>
+<select class="block w-full rounded-lg border-gray-300 dark:border-gray-600 bg-background-light dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-primary focus:border-primary placeholder-gray-500 dark:placeholder-gray-400 shadow-sm text-base py-3 px-4" id="biller" name="biller">
+<option disabled="" selected="">Select a biller</option>
+<option>Electricity &amp; Water</option>
+<option>Internet Provider</option>
+<option>TV Subscription</option>
+<option>Taxes</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-2" for="account-number">Account Number</label>
+<input class="block w-full rounded-lg border-gray-300 dark:border-gray-600 bg-background-light dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-primary focus:border-primary placeholder-gray-500 dark:placeholder-gray-400 shadow-sm text-base py-3 px-4" id="account-number" name="account-number" placeholder="e.g., 1029384756" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-2" for="amount">Amount</label>
+<div class="relative rounded-lg shadow-sm">
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4">
+<span class="text-gray-500 dark:text-gray-400 sm:text-sm">RWF</span>
+</div>
+<input class="block w-full rounded-lg border-gray-300 dark:border-gray-600 bg-background-light dark:bg-gray-800 text-gray-900 dark:text-white focus:ring-primary focus:border-primary placeholder-gray-500 dark:placeholder-gray-400 text-base py-3 pl-14 pr-4" id="amount" name="amount" placeholder="0.00" type="number"/>
+</div>
+</div>
+</div>
+<div class="flex justify-end pt-4">
+<button class="w-full sm:w-auto flex justify-center py-3 px-8 border border-transparent rounded-lg shadow-sm text-sm font-medium text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark transition-all" type="submit">
+                Proceed to Pay
+              </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

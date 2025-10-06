@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IKIMINA eBanking App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1193d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101c22",
+                        "foreground-light": "#111827",
+                        "foreground-dark": "#f9fafb",
+                        "subtle-light": "#6b7280",
+                        "subtle-dark": "#9ca3af",
+                        "border-light": "#e5e7eb",
+                        "border-dark": "#374151"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "0.75rem",
+                        "xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="flex flex-col min-h-screen">
+<header class="flex items-center justify-between px-6 py-4 border-b border-border-light dark:border-border-dark">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
+<svg class="text-white" fill="none" height="24" viewBox="0 0 48 48" width="24" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M24 4H42V17.3333V30.6667H24V44H6V30.6667V17.3333H24V4Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold text-foreground-light dark:text-foreground-dark tracking-tighter">IKIMINA</h2>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-background-light dark:bg-background-dark border border-border-light dark:border-border-dark text-foreground-light dark:text-foreground-dark hover:bg-primary/10 dark:hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-2xl">help</span>
+</button>
+<div class="w-10 h-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuADFgcCeJGFVT4e6UqCWqhY_Ck082UjWi4DKoaZsV_4TuZ_aV-glXjzT3AboF8rwmJ1WPUM_cRpKf2DVjg6qlVwULqdmzZY3LzZC294JbbfbmC8I6KirkIf3yfmzdma8bwWN6R-SGk6DR_AFJrBWLPY3pJ-YjOsjiz_h6DY5D9MrhHH1K_e4VnhKnEHFJpKXZH8ohN7gUKPg86B7TSPXYpkxmDT5o4gJq0rczsP7otts37ptQXI_mxrcsRQqsXZfqs61VasTdwPnOQ");'></div>
+</div>
+</header>
+<main class="flex-grow flex items-center justify-center px-4 py-8 sm:px-6 lg:px-8">
+<div class="w-full max-w-lg space-y-8">
+<div>
+<h1 class="text-3xl font-extrabold text-center text-foreground-light dark:text-foreground-dark tracking-tight">What type of loan are you interested in?</h1>
+<p class="mt-2 text-center text-md text-subtle-light dark:text-subtle-dark">Choose an option below to get started with your application.</p>
+</div>
+<form class="space-y-4">
+<fieldset>
+<legend class="sr-only">Loan Types</legend>
+<div class="space-y-4">
+<label class="relative flex items-start p-5 rounded-lg border border-border-light dark:border-border-dark cursor-pointer has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary/50 transition-all bg-white dark:bg-background-dark/50 hover:bg-primary/5 dark:hover:bg-primary/10">
+<input checked="" class="h-5 w-5 border-border-light dark:border-border-dark text-primary focus:ring-primary" name="loan_type" type="radio"/>
+<div class="ml-4 flex flex-col">
+<span class="text-base font-medium text-foreground-light dark:text-foreground-dark">Personal loan</span>
+<span class="text-sm text-subtle-light dark:text-subtle-dark mt-1">For personal needs like home improvements or debt consolidation.</span>
+</div>
+</label>
+<label class="relative flex items-start p-5 rounded-lg border border-border-light dark:border-border-dark cursor-pointer has-[:checked]:border-primary has-[:checked]:ring-2 has-[:checked]:ring-primary/50 transition-all bg-white dark:bg-background-dark/50 hover:bg-primary/5 dark:hover:bg-primary/10">
+<input class="h-5 w-5 border-border-light dark:border-border-dark text-primary focus:ring-primary" name="loan_type" type="radio"/>
+<div class="ml-4 flex flex-col">
+<span class="text-base font-medium text-foreground-light dark:text-foreground-dark">Business loan</span>
+<span class="text-sm text-subtle-light dark:text-subtle-dark mt-1">For business needs like expansion or equipment purchase.</span>
+</div>
+</label>
+</div>
+</fieldset>
+<div class="pt-4">
+<button class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-base font-medium text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-background-light dark:focus:ring-offset-background-dark focus:ring-primary transition-colors" type="submit">
+                        Continue
+                    </button>
+</div>
+</form>
+</div>
+</main>
+<footer class="text-center py-4 px-6 border-t border-border-light dark:border-border-dark">
+<p class="text-sm text-subtle-light dark:text-subtle-dark">© 2024 IKIMINA. All rights reserved.</p>
+</footer>
+</div>
+
+</body></html>

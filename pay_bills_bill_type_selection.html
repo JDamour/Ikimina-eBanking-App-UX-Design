@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+            },
+            fontFamily: {
+              display: ["Inter"],
+            },
+            borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          },
+        },
+      };
+    </script>
+<title>IKIMINA eBanking - Pay a Bill</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="flex flex-col min-h-screen">
+<header class="flex items-center justify-between px-6 md:px-10 py-3 border-b border-primary/20">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold text-black dark:text-white">IKIMINA eBanking</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center w-10 h-10 rounded-full bg-primary/10 text-primary hover:bg-primary/20">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M140,180a12,12,0,1,1-12-12A12,12,0,0,1,140,180ZM128,72c-22.06,0-40,16.15-40,36v4a8,8,0,0,0,16,0v-4c0-11,10.77-20,24-20s24,9,24,20-10.77,20-24,20a8,8,0,0,0-8,8v8a8,8,0,0,0,16,0v-.72c18.24-3.35,32-17.9,32-35.28C168,88.15,150.06,72,128,72Zm104,56A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"></path>
+</svg>
+</button>
+<div class="w-10 h-10 bg-center bg-no-repeat bg-cover rounded-full" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA1Y2JJtTgn_lei91GeujevOMy7BWBoGZrjdPtnuT-PZ_KMuyiFD64fLnhM9I-JCB58lm_HFyz8Y5dn623WEgwCFp6-oc6-l10XInvA4bQdO6YBWiLhfaxOpID3UKqaZj89n3gVj76dkDhKMIJAeuvHRqu2Q5GI5gLuSqJAjTSF0nCF-6tcE7amljx_g9RNaakvJPUCwweUGyzUjT9ifkBWBQe73FECxnsQa-Nw5OLvyM7hqQGt6-dzc9IsJSNJzHqePgMQ5kjzgow");'></div>
+</div>
+</header>
+<main class="flex-grow w-full max-w-2xl px-4 py-8 mx-auto sm:px-6 lg:px-8">
+<div class="flex flex-col space-y-8">
+<div>
+<h2 class="text-3xl font-bold text-black dark:text-white">Pay a bill</h2>
+<p class="mt-2 text-black/60 dark:text-white/60">
+              Select the type of bill you want to pay.
+            </p>
+</div>
+<div class="grid grid-cols-1 gap-4 sm:grid-cols-2 md:grid-cols-3">
+<a class="flex flex-col items-center justify-center p-6 space-y-3 transition-all duration-200 ease-in-out border rounded-lg bg-background-light dark:bg-background-dark border-primary/20 hover:bg-primary/10 dark:hover:bg-primary/20 hover:shadow-lg" href="#">
+<div class="flex items-center justify-center w-12 h-12 rounded-full bg-primary/20 text-primary">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M215.79,118.17a8,8,0,0,0-5-5.66L153.18,90.9l14.66-73.33a8,8,0,0,0-13.69-7l-112,120a8,8,0,0,0,3,13l57.63,21.61L88.16,238.43a8,8,0,0,0,13.69,7l112-120A8,8,0,0,0,215.79,118.17ZM109.37,214l10.47-52.38a8,8,0,0,0-5-9.06L62,132.71l84.62-90.66L136.16,94.43a8,8,0,0,0,5,9.06l52.8,19.8Z"></path>
+</svg>
+</div>
+<p class="font-medium text-black dark:text-white">Electricity</p>
+</a>
+<a class="flex flex-col items-center justify-center p-6 space-y-3 transition-all duration-200 ease-in-out border rounded-lg bg-background-light dark:bg-background-dark border-primary/20 hover:bg-primary/10 dark:hover:bg-primary/20 hover:shadow-lg" href="#">
+<div class="flex items-center justify-center w-12 h-12 rounded-full bg-primary/20 text-primary">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M174,47.75a254.19,254.19,0,0,0-41.45-38.3,8,8,0,0,0-9.18,0A254.19,254.19,0,0,0,82,47.75C54.51,79.32,40,112.6,40,144a88,88,0,0,0,176,0C216,112.6,201.49,79.32,174,47.75ZM128,216a72.08,72.08,0,0,1-72-72c0-57.23,55.47-105,72-118,16.53,13,72,60.75,72,118A72.08,72.08,0,0,1,128,216Zm55.89-62.66a57.6,57.6,0,0,1-46.56,46.55A8.75,8.75,0,0,1,136,200a8,8,0,0,1-1.32-15.89c16.57-2.79,30.63-16.85,33.44-33.45a8,8,0,0,1,15.78,2.68Z"></path>
+</svg>
+</div>
+<p class="font-medium text-black dark:text-white">Water</p>
+</a>
+<a class="flex flex-col items-center justify-center p-6 space-y-3 transition-all duration-200 ease-in-out border rounded-lg bg-background-light dark:bg-background-dark border-primary/20 hover:bg-primary/10 dark:hover:bg-primary/20 hover:shadow-lg" href="#">
+<div class="flex items-center justify-center w-12 h-12 rounded-full bg-primary/20 text-primary">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M140,204a12,12,0,1,1-12-12A12,12,0,0,1,140,204ZM237.08,87A172,172,0,0,0,18.92,87,8,8,0,0,0,29.08,99.37a156,156,0,0,1,197.84,0A8,8,0,0,0,237.08,87ZM205,122.77a124,124,0,0,0-153.94,0A8,8,0,0,0,61,135.31a108,108,0,0,1,134.06,0,8,8,0,0,0,11.24-1.3A8,8,0,0,0,205,122.77Zm-32.26,35.76a76.05,76.05,0,0,0-89.42,0,8,8,0,0,0,9.42,12.94,60,60,0,0,1,70.58,0,8,8,0,1,0,9.42-12.94Z"></path>
+</svg>
+</div>
+<p class="font-medium text-black dark:text-white">Internet</p>
+</a>
+<a class="flex flex-col items-center justify-center p-6 space-y-3 transition-all duration-200 ease-in-out border rounded-lg bg-background-light dark:bg-background-dark border-primary/20 hover:bg-primary/10 dark:hover:bg-primary/20 hover:shadow-lg" href="#">
+<div class="flex items-center justify-center w-12 h-12 rounded-full bg-primary/20 text-primary">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M216,64H147.31l34.35-34.34a8,8,0,1,0-11.32-11.32L128,60.69,85.66,18.34A8,8,0,0,0,74.34,29.66L108.69,64H40A16,16,0,0,0,24,80V200a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V80A16,16,0,0,0,216,64ZM40,80H144V200H40ZM216,200H160V80h56V200Zm-16-84a12,12,0,1,1-12-12A12,12,0,0,1,200,116Zm0,48a12,12,0,1,1-12-12A12,12,0,0,1,200,164Z"></path>
+</svg>
+</div>
+<p class="font-medium text-black dark:text-white">TV</p>
+</a>
+<a class="flex flex-col items-center justify-center p-6 space-y-3 transition-all duration-200 ease-in-out border rounded-lg bg-background-light dark:bg-background-dark border-primary/20 hover:bg-primary/10 dark:hover:bg-primary/20 hover:shadow-lg" href="#">
+<div class="flex items-center justify-center w-12 h-12 rounded-full bg-primary/20 text-primary">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"></path>
+</svg>
+</div>
+<p class="font-medium text-black dark:text-white">Phone</p>
+</a>
+<a class="flex flex-col items-center justify-center p-6 space-y-3 transition-all duration-200 ease-in-out border rounded-lg bg-background-light dark:bg-background-dark border-primary/20 hover:bg-primary/10 dark:hover:bg-primary/20 hover:shadow-lg" href="#">
+<div class="flex items-center justify-center w-12 h-12 rounded-full bg-primary/20 text-primary">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path>
+</svg>
+</div>
+<p class="font-medium text-black dark:text-white">Other</p>
+</a>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

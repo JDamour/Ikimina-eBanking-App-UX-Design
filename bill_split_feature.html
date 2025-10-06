@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>IKIMINA eBanking - Split Bill</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1193d4",
+              "background-light": "#f6f7f8",
+              "background-dark": "#101c22",
+              "content-light": "#ffffff",
+              "content-dark": "#1a2a33",
+              "text-primary-light": "#111618",
+              "text-primary-dark": "#f0f3f4",
+              "text-secondary-light": "#617c89",
+              "text-secondary-dark": "#9cb3bf",
+              "border-light": "#e3e8eb",
+              "border-dark": "#2d3f4d",
+            },
+            fontFamily: {
+              display: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              lg: "0.75rem",
+              xl: "1rem",
+              full: "9999px",
+            },
+          },
+        },
+      };
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+      }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-primary-light dark:text-text-primary-dark">
+<div class="flex min-h-screen w-full flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-border-light dark:border-border-dark px-10 py-4">
+<div class="flex items-center gap-4">
+<div class="w-8 h-8 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold">IKIMINA eBanking</h2>
+</div>
+<div class="flex items-center gap-6">
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-background-light dark:bg-background-dark hover:bg-primary/10 dark:hover:bg-primary/20 text-text-secondary-light dark:text-text-secondary-dark">
+<svg fill="currentColor" height="24" viewBox="0 0 256 256" width="24" xmlns="http://www.w3.org/2000/svg">
+<path d="M140,180a12,12,0,1,1-12-12A12,12,0,0,1,140,180ZM128,72c-22.06,0-40,16.15-40,36v4a8,8,0,0,0,16,0v-4c0-11,10.77-20,24-20s24,9,24,20-10.77,20-24,20a8,8,0,0,0-8,8v8a8,8,0,0,0,16,0v-.72c18.24-3.35,32-17.9,32-35.28C168,88.15,150.06,72,128,72Zm104,56A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"></path>
+</svg>
+</button>
+<div class="h-12 w-12 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD-yM_gUGJbDTF5tpQK9SGMkSq4d-FVLtYS_Es67RnjZX2F2p8sTP61f7yGmTh99zFGC3-hkoimqAHmby_2r5Dd3pPHpu4C8FWn-RFaIIu9hrxXhDaYRBga0n0crt0_7LUH15Gbuq4-EV7i_Gd0T-TioKDOm-qwk4U_G2MDqfTdSNh8NJZUKvB8ZIdk1KjeUSRrgoe_BE14_pJ877qudZ4n6c6BsQfXJWds_6H9Da52uczPKvF1tU1zYkEbACKjvHRnRng1C3arjqQ");'></div>
+</div>
+</header>
+<main class="flex flex-1 justify-center py-12 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-lg space-y-8">
+<div>
+<h1 class="text-4xl font-bold tracking-tight">Split Bill</h1>
+<p class="mt-2 text-text-secondary-light dark:text-text-secondary-dark">Split payments with your friends and family effortlessly.</p>
+</div>
+<div class="space-y-6 rounded-lg bg-content-light dark:bg-content-dark p-6 shadow-sm">
+<div>
+<label class="block text-sm font-medium text-text-primary-light dark:text-text-primary-dark" for="total-amount">Total Amount (RWF)</label>
+<div class="relative mt-2">
+<input class="form-input block w-full rounded-lg border-border-light bg-background-light dark:border-border-dark dark:bg-background-dark py-4 pl-4 pr-12 text-lg focus:border-primary focus:ring-primary" id="total-amount" name="total-amount" placeholder="100,000" type="text"/>
+<div class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-4">
+<span class="text-text-secondary-light dark:text-text-secondary-dark sm:text-sm">RWF</span>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-lg font-bold">Participants (4)</h3>
+<div class="mt-4 space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="h-12 w-12 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCwSc2_Wso0jjmqhKJ5KK5-CvEi30HjXFMe2M-AkRcApxDn1Z5cNatI4XUJszy_x3vseBhiK_KZxNMhkyfVFEn8qMPRY7YPfyRn0g15Jy9_UqPSUyKuvfkNvSNv42e4dtF_ospBLq7fq50lnk1-pLQXLys-3-C7IniK41wgljmUARE-YyVltiwI8NHdjquxuoKAnr7KIfhTcV3dkagmhjz3mNGgLQVVesfnHCYtmCO952S5qmPy6x0v9HW5VWhGa1-KY3iIJQcH3E0");'></div>
+<div>
+<p class="font-medium">Alice (You)</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">alice.doe@email.com</p>
+</div>
+</div>
+<p class="font-medium">RWF 25,000</p>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="h-12 w-12 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAjj8dacoP6_mDwwmgF02SEBiXpDkael9mlsOpCc9tysAvtbCzxV6hu5o-Wek-SjW59zS8aNtx45nvKQm8veGz0jGeh8tkrs_bBurHD079_I-6z7FSkXc6FufBOFMjtm59wghMPzPudl5AgvoiJ_IEpRwc14kQbAHsCVfs2agjZ9YapV_cd31YLEYZC8yolwDH4iNNSd7qYPburEawprP6bXfD-KnCGnGyJ60oEDlaYZSzjoW9sXwWSNsDgbxI2Xt42N5WItJjPCkU");'></div>
+<div>
+<p class="font-medium">Bob</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">bob.smith@email.com</p>
+</div>
+</div>
+<p class="font-medium">RWF 25,000</p>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="h-12 w-12 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDdE-KI8nlv9n4uOV6UlsU_z3HmvtoQ3kIAGPsBKOM6m83sQd9_wrTvHR_AKXVitUadwy1vcLEmsFngjld6V7IkJ0piOSfjF56-4arRloFAHv8u2wLxMSQxxHcIkSgO1gQbVHNgbvNLYRS_C_esZukN91aSfUm8ph-ZKvqAj3jb7Vd3mlP4qOPldML-LebVt1c6vxMardIoGQzz8ExiXVixqG2PuRZbewHy6aeD2rGHQSAV3yS2P0clVv9Z_ocpk9_twFT5fXgugY8");'></div>
+<div>
+<p class="font-medium">Charlie</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">charlie.b@email.com</p>
+</div>
+</div>
+<p class="font-medium">RWF 25,000</p>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="h-12 w-12 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC3xQZP5vcpmlNBj9EKNtbC9DoAK6QIZ-PfOsqYi3cbwXSBhjX7xRjaambLJ_aKVPRGzSb0KZ0PQg-uptvQ1CvOEhRObM6ZkFYbSIsBzyISfWHAEvQ7pyon9zfpuTDNkRkDrUz9GlmlDRJuo9toOsLnx6MgoBCDRFyw50ofOuZf3bk6k2Ku1GNBVufFjL2cE6UcwPnH9dm7v9wToOJx1oxfO1xnj1pIx4St2hBFbjX7gjH1v0Xn4PTtgftLrvxNG9wYBPij_MPZL9U");'></div>
+<div>
+<p class="font-medium">Diana</p>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark">diana.p@email.com</p>
+</div>
+</div>
+<p class="font-medium">RWF 25,000</p>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-4 border-t border-border-light dark:border-border-dark">
+<button class="flex items-center gap-2 text-primary hover:underline">
+<svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M10 3a1 1 0 011 1v5h5a1 1 0 110 2h-5v5a1 1 0 11-2 0v-5H4a1 1 0 110-2h5V4a1 1 0 011-1z" fill-rule="evenodd"></path>
+</svg>
+<span>Add Participant</span>
+</button>
+</div>
+<div class="pt-4">
+<button class="flex w-full cursor-pointer items-center justify-center rounded-lg bg-primary py-4 px-5 text-base font-bold text-white shadow-sm transition-colors hover:bg-primary/90">
+                Confirm Split
+              </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>
